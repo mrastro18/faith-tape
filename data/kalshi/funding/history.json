@@ -1,7 +1,1039 @@
 {
- "at": 1795824462135,
+ "at": 1795910862594,
  "json": {
   "funding_rates": [
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.1645",
+    "market_ticker": "KXAAPLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.9195",
+    "market_ticker": "KXAAVEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.8335",
+    "market_ticker": "KXABBVPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.1597",
+    "market_ticker": "KXABTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.8332",
+    "market_ticker": "KXACNPERP"
+   },
+   {
+    "funding_rate": -0.0001180345137534,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.1446",
+    "market_ticker": "KXADAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.6894",
+    "market_ticker": "KXADBEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.9321",
+    "market_ticker": "KXADIPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.3868",
+    "market_ticker": "KXADPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.4168",
+    "market_ticker": "KXAMATPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "8.4608",
+    "market_ticker": "KXAMDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "9.4917",
+    "market_ticker": "KXAMGNPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.0824",
+    "market_ticker": "KXAMZNPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.4909",
+    "market_ticker": "KXANETPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.8398",
+    "market_ticker": "KXANTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.5028",
+    "market_ticker": "KXAPHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.9724",
+    "market_ticker": "KXAPPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.4247",
+    "market_ticker": "KXARMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "26.4932",
+    "market_ticker": "KXASMLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.2391",
+    "market_ticker": "KXAVGOPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.3288",
+    "market_ticker": "KXAXPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.7930",
+    "market_ticker": "KXBABAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.9820",
+    "market_ticker": "KXBACPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.3426",
+    "market_ticker": "KXBAPERP"
+   },
+   {
+    "funding_rate": -0.0005025059891788,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.0972",
+    "market_ticker": "KXBCHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.0062",
+    "market_ticker": "KXBKNGPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "23.3368",
+    "market_ticker": "KXBLKPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.5504",
+    "market_ticker": "KXBNBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "11.6141",
+    "market_ticker": "KXBRKBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.9263",
+    "market_ticker": "KXBTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "11.2348",
+    "market_ticker": "KXCATPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.7329",
+    "market_ticker": "KXCOPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "21.9583",
+    "market_ticker": "KXCOSTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.3106",
+    "market_ticker": "KXCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.9606",
+    "market_ticker": "KXCRMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.3326",
+    "market_ticker": "KXCRWDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.9373",
+    "market_ticker": "KXCSCOPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.2482",
+    "market_ticker": "KXCVXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.3241",
+    "market_ticker": "KXDELLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "13.0809",
+    "market_ticker": "KXDEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.5727",
+    "market_ticker": "KXDHRPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.5450",
+    "market_ticker": "KXDISPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.6452",
+    "market_ticker": "KXDOGEPERP"
+   },
+   {
+    "funding_rate": -0.0001430388611579,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.6449",
+    "market_ticker": "KXETHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.5118",
+    "market_ticker": "KXETNPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.4802",
+    "market_ticker": "KXGEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "14.7119",
+    "market_ticker": "KXGEVPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.5366",
+    "market_ticker": "KXGILDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.4806",
+    "market_ticker": "KXGOOGLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "16.2690",
+    "market_ticker": "KXGSPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.2364",
+    "market_ticker": "KXHDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.2379",
+    "market_ticker": "KXHYPEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.9541",
+    "market_ticker": "KXIBMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.1563",
+    "market_ticker": "KXINTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "8.6015",
+    "market_ticker": "KXISRGPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.5085",
+    "market_ticker": "KXJNJPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.4579",
+    "market_ticker": "KXJPMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.7910",
+    "market_ticker": "KXKLACPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.9488",
+    "market_ticker": "KXKOPERP"
+   },
+   {
+    "funding_rate": -0.0002538946967509,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.5525",
+    "market_ticker": "KXKSHIBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "9.0392",
+    "market_ticker": "KXLINKPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "10.6407",
+    "market_ticker": "KXLINPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "27.8556",
+    "market_ticker": "KXLLYPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.1098",
+    "market_ticker": "KXLMTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.8151",
+    "market_ticker": "KXLRCXPERP"
+   },
+   {
+    "funding_rate": -0.0001292578794669,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.3783",
+    "market_ticker": "KXLTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "13.3370",
+    "market_ticker": "KXMAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "8.4208",
+    "market_ticker": "KXMARPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.6497",
+    "market_ticker": "KXMCDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.5708",
+    "market_ticker": "KXMETAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.8244",
+    "market_ticker": "KXMRKPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.8093",
+    "market_ticker": "KXMRVLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "9.8526",
+    "market_ticker": "KXMSFTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.4150",
+    "market_ticker": "KXMSPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.9732",
+    "market_ticker": "KXMUPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.9415",
+    "market_ticker": "KXNEARPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.6972",
+    "market_ticker": "KXNEEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.1352",
+    "market_ticker": "KXNEMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.2173",
+    "market_ticker": "KXNFLXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.0079",
+    "market_ticker": "KXNVDAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.1430",
+    "market_ticker": "KXORCLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.3295",
+    "market_ticker": "KXPANWPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.8916",
+    "market_ticker": "KXPEPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.5699",
+    "market_ticker": "KXPFEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.4532",
+    "market_ticker": "KXPGPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.5399",
+    "market_ticker": "KXPLDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.4412",
+    "market_ticker": "KXPLTRPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.7510",
+    "market_ticker": "KXPMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.5759",
+    "market_ticker": "KXQCOMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.9933",
+    "market_ticker": "KXQQQPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.9640",
+    "market_ticker": "KXRTXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.1758",
+    "market_ticker": "KXSBUXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.8809",
+    "market_ticker": "KXSCHWPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.8320",
+    "market_ticker": "KXSHOPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.3833",
+    "market_ticker": "KXSKHYPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.7072",
+    "market_ticker": "KXSNDKPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.0449",
+    "market_ticker": "KXSOLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.6712",
+    "market_ticker": "KXSPCXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "14.5821",
+    "market_ticker": "KXSPYPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "10.1794",
+    "market_ticker": "KXSTXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "6.5304",
+    "market_ticker": "KXSUIPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.8718",
+    "market_ticker": "KXTJXPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "13.6505",
+    "market_ticker": "KXTMOPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.3991",
+    "market_ticker": "KXTMUSPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "8.0026",
+    "market_ticker": "KXTSLAPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.0583",
+    "market_ticker": "KXTSMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.5934",
+    "market_ticker": "KXTXNPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.3322",
+    "market_ticker": "KXUBERPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.0333",
+    "market_ticker": "KXUNHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.6654",
+    "market_ticker": "KXUNIPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.9576",
+    "market_ticker": "KXUNPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.2527",
+    "market_ticker": "KXUS2000PERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "12.9185",
+    "market_ticker": "KXUS500PERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.3438",
+    "market_ticker": "KXUSTECH100PERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "8.5986",
+    "market_ticker": "KXVPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.6449",
+    "market_ticker": "KXVVVPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.9510",
+    "market_ticker": "KXVZPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "5.8388",
+    "market_ticker": "KXWDCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "4.9874",
+    "market_ticker": "KXWELLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "1.6441",
+    "market_ticker": "KXWFCPERP"
+   },
+   {
+    "funding_rate": -0.0004746408941107,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.2370",
+    "market_ticker": "KXWLDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "2.6602",
+    "market_ticker": "KXWMTPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "3.2056",
+    "market_ticker": "KXXOMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "0.9370",
+    "market_ticker": "KXXRPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T21:00:00Z",
+    "mark_price": "7.1692",
+    "market_ticker": "KXZECPERP"
+   },
+   {
+    "funding_rate": -0.0003112254927566,
+    "funding_time": "2026-11-28T19:30:00Z",
+    "mark_price": "0.9105",
+    "market_ticker": "KXBRENTFUTURE"
+   },
+   {
+    "funding_rate": -0.0046130525363806,
+    "funding_time": "2026-11-28T19:30:00Z",
+    "mark_price": "0.3491",
+    "market_ticker": "KXHHGASFUTURE"
+   },
+   {
+    "funding_rate": 0.0009366202706531,
+    "funding_time": "2026-11-28T19:30:00Z",
+    "mark_price": "0.8315",
+    "market_ticker": "KXWTIFUTURE"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "2.7871",
+    "market_ticker": "KXALUMINUMPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "5.6108",
+    "market_ticker": "KXCOPPERPERP"
+   },
+   {
+    "funding_rate": 0.0002057711935847,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "3.6606",
+    "market_ticker": "KXGOLDPERP"
+   },
+   {
+    "funding_rate": 0.0002731032001724,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "0.9045",
+    "market_ticker": "KXPALLADIUMPERP"
+   },
+   {
+    "funding_rate": -0.0005261638461674,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "1.3363",
+    "market_ticker": "KXPLATINUMPERP"
+   },
+   {
+    "funding_rate": 0.0004324504455665,
+    "funding_time": "2026-11-28T15:00:00Z",
+    "mark_price": "4.3705",
+    "market_ticker": "KXSILVERPERP"
+   },
+   {
+    "funding_rate": -0.0001248809893935,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "0.9309",
+    "market_ticker": "KXAAVEPERP"
+   },
+   {
+    "funding_rate": -0.0001301228552076,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "0.1459",
+    "market_ticker": "KXADAPERP"
+   },
+   {
+    "funding_rate": -0.0004465325389046,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "2.0495",
+    "market_ticker": "KXBCHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "0.5505",
+    "market_ticker": "KXBNBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "5.9155",
+    "market_ticker": "KXBTCPERP"
+   },
+   {
+    "funding_rate": -0.0001230086636464,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "5.6609",
+    "market_ticker": "KXDOGEPERP"
+   },
+   {
+    "funding_rate": -0.0001619027106021,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "1.6457",
+    "market_ticker": "KXETHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "6.2711",
+    "market_ticker": "KXHYPEPERP"
+   },
+   {
+    "funding_rate": -0.0002884468084989,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "3.5933",
+    "market_ticker": "KXKSHIBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "9.1611",
+    "market_ticker": "KXLINKPERP"
+   },
+   {
+    "funding_rate": -0.000121144733966,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "4.3890",
+    "market_ticker": "KXLTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "2.9729",
+    "market_ticker": "KXNEARPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "7.0857",
+    "market_ticker": "KXSOLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "6.6241",
+    "market_ticker": "KXSUIPERP"
+   },
+   {
+    "funding_rate": 0.0003704124501683,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "4.6969",
+    "market_ticker": "KXUNIPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "2.6585",
+    "market_ticker": "KXVVVPERP"
+   },
+   {
+    "funding_rate": -0.000137036202037,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "0.2387",
+    "market_ticker": "KXWLDPERP"
+   },
+   {
+    "funding_rate": 0.000107060575089,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "0.9406",
+    "market_ticker": "KXXRPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T13:00:00Z",
+    "mark_price": "7.1744",
+    "market_ticker": "KXZECPERP"
+   },
+   {
+    "funding_rate": -0.0001702802444586,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "0.9374",
+    "market_ticker": "KXAAVEPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "0.1470",
+    "market_ticker": "KXADAPERP"
+   },
+   {
+    "funding_rate": -0.0004833439151505,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "2.0805",
+    "market_ticker": "KXBCHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "0.5544",
+    "market_ticker": "KXBNBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "5.9938",
+    "market_ticker": "KXBTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "5.7258",
+    "market_ticker": "KXDOGEPERP"
+   },
+   {
+    "funding_rate": -0.0001693927418248,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "1.6615",
+    "market_ticker": "KXETHPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "6.4013",
+    "market_ticker": "KXHYPEPERP"
+   },
+   {
+    "funding_rate": -0.0002769960296406,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "3.6453",
+    "market_ticker": "KXKSHIBPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "9.2096",
+    "market_ticker": "KXLINKPERP"
+   },
+   {
+    "funding_rate": -0.0001058852189647,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "4.4498",
+    "market_ticker": "KXLTCPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "3.0312",
+    "market_ticker": "KXNEARPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "7.1514",
+    "market_ticker": "KXSOLPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "6.6818",
+    "market_ticker": "KXSUIPERP"
+   },
+   {
+    "funding_rate": 0.0002008086702051,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "4.7196",
+    "market_ticker": "KXUNIPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "2.6329",
+    "market_ticker": "KXVVVPERP"
+   },
+   {
+    "funding_rate": -0.0002298955484257,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "0.2430",
+    "market_ticker": "KXWLDPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "0.9483",
+    "market_ticker": "KXXRPPERP"
+   },
+   {
+    "funding_rate": 0,
+    "funding_time": "2026-11-28T05:00:00Z",
+    "mark_price": "7.4615",
+    "market_ticker": "KXZECPERP"
+   },
    {
     "funding_rate": 0.0000209548245229,
     "funding_time": "2026-11-27T21:00:00Z",
