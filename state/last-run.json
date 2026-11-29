@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T13:07:44.562Z",
- "run": "46265748506",
+ "at": "2026-11-29T13:37:48.079Z",
+ "run": "46268405609",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 211,
+   "ms": 337,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17701,
+   "ms": 24390,
    "bases": 15,
-   "bars": 2297
+   "bars": 3267
   },
   "coinbase": {
    "ok": true,
-   "ms": 20729,
+   "ms": 36289,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 9457,
+   "bars": 15995,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 86172,
+   "ms": 56572,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 681,
+   "tradesWritten": 3519,
    "symbolsBehind": 0
   }
  },
- "calls": 684,
- "http": [],
- "ms": 86175
+ "calls": 749,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/LTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 56576
 }
