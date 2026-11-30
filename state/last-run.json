@@ -1,15 +1,15 @@
 {
- "at": "2026-11-30T14:37:48.143Z",
- "run": "46440946959",
+ "at": "2026-11-30T15:07:49.936Z",
+ "run": "46446549905",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 297,
+   "ms": 220,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 23251,
+   "ms": 22142,
    "bases": 15,
-   "bars": 3387
+   "bars": 3338
   },
   "coinbase": {
    "ok": true,
-   "ms": 36993,
+   "ms": 34921,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 16225,
+   "bars": 15353,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 92419,
+   "ms": 74175,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 2154,
+   "tradesWritten": 2331,
    "symbolsBehind": 0
   }
  },
- "calls": 740,
- "http": [],
- "ms": 92422
+ "calls": 769,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/CHZ-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/FET-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 74178
 }
