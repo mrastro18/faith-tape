@@ -1,6 +1,6 @@
 {
- "at": "2026-11-30T22:37:52.277Z",
- "run": "46528853494",
+ "at": "2026-11-30T23:07:44.604Z",
+ "run": "46533612640",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 160,
+   "ms": 236,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 21002,
+   "ms": 18806,
    "bases": 15,
-   "bars": 3052
+   "bars": 2664
   },
   "coinbase": {
    "ok": true,
-   "ms": 25888,
+   "ms": 23943,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 14924,
+   "bars": 12012,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79739,
+   "ms": 81034,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 2789,
+   "tradesWritten": 1360,
    "symbolsBehind": 0
   }
  },
- "calls": 717,
+ "calls": 703,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/SKY-USD/trades",
+   "path": "/products/XTZ-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79741
+ "ms": 81035
 }
