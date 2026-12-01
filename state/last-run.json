@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T02:08:06.345Z",
- "run": "46558598682",
+ "at": "2026-12-01T02:37:47.524Z",
+ "run": "46562416421",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 248,
+   "ms": 225,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17848,
+   "ms": 23202,
    "bases": 15,
-   "bars": 2534
+   "bars": 3011
   },
   "coinbase": {
    "ok": true,
-   "ms": 26459,
+   "ms": 32713,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 11939,
+   "bars": 19207,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 57175,
+   "ms": 79825,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 917,
+   "tradesWritten": 3594,
    "symbolsBehind": 0
   }
  },
- "calls": 689,
- "http": [],
- "ms": 57177
+ "calls": 758,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ME-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/TOSHI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 79828
 }
