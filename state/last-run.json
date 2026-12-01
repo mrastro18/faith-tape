@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T04:37:44.835Z",
- "run": "46577011599",
+ "at": "2026-12-01T05:07:58.924Z",
+ "run": "46580606055",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 192,
+   "ms": 236,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18831,
+   "ms": 17763,
    "bases": 15,
-   "bars": 2219
+   "bars": 1974
   },
   "coinbase": {
    "ok": true,
-   "ms": 22572,
+   "ms": 24926,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 11667,
+   "bars": 9877,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 72783,
+   "ms": 56934,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 697,
+   "tradesWritten": 530,
    "symbolsBehind": 0
   }
  },
- "calls": 689,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TROLL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 72785
+ "calls": 682,
+ "http": [],
+ "ms": 56936
 }
