@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T20:07:49.112Z",
- "run": "46734024908",
+ "at": "2026-12-01T20:37:49.346Z",
+ "run": "46739697604",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 344,
+   "ms": 264,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 19978,
+   "ms": 18865,
    "bases": 15,
-   "bars": 2923
+   "bars": 2832
   },
   "coinbase": {
    "ok": true,
-   "ms": 27399,
+   "ms": 24631,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 10956,
+   "bars": 10260,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 66628,
+   "ms": 82242,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 679,
+   "tradesWritten": 812,
    "symbolsBehind": 0
   }
  },
- "calls": 696,
- "http": [],
- "ms": 66630
+ "calls": 700,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/QNT-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/WIF-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 82245
 }
