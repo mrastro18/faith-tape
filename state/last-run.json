@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T23:07:47.436Z",
- "run": "46766624743",
+ "at": "2026-12-01T23:38:01.944Z",
+ "run": "46771463502",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 231,
+   "ms": 257,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 21034,
+   "ms": 17770,
    "bases": 15,
-   "bars": 3285
+   "bars": 2395
   },
   "coinbase": {
    "ok": true,
-   "ms": 26620,
+   "ms": 29330,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 14098,
+   "bars": 11635,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 76532,
+   "ms": 57293,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 1553,
+   "tradesWritten": 481,
    "symbolsBehind": 0
   }
  },
- "calls": 718,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/PNUT-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 76534
+ "calls": 693,
+ "http": [],
+ "ms": 57295
 }
