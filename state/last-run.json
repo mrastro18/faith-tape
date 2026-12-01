@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T15:07:50.987Z",
- "run": "46675229406",
+ "at": "2026-12-01T15:37:52.239Z",
+ "run": "46681213765",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 273,
+   "ms": 271,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,58 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 29838,
+   "ms": 22167,
    "bases": 15,
-   "bars": 4570
+   "bars": 3570
   },
   "coinbase": {
    "ok": true,
-   "ms": 40233,
+   "ms": 28615,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 19221,
+   "bars": 16116,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 75970,
+   "ms": 75251,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 3124,
+   "tradesWritten": 1841,
    "symbolsBehind": 0
   }
  },
- "calls": 805,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/KNC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SKL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 75972
+ "calls": 738,
+ "http": [],
+ "ms": 75253
 }
