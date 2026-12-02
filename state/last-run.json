@@ -1,6 +1,6 @@
 {
- "at": "2026-12-02T14:37:50.791Z",
- "run": "46904664668",
+ "at": "2026-12-02T15:08:08.638Z",
+ "run": "46910648468",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 249,
+   "ms": 416,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 21004,
+   "ms": 21079,
    "bases": 15,
-   "bars": 3026
+   "bars": 3128
   },
   "coinbase": {
    "ok": true,
-   "ms": 32113,
+   "ms": 39434,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 15373,
+   "bars": 15220,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 81839,
+   "ms": 58206,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 2209,
+   "tradesWritten": 1920,
    "symbolsBehind": 0
   }
  },
- "calls": 738,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/GLM-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/RENDER-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 81841
+ "calls": 751,
+ "http": [],
+ "ms": 58209
 }
