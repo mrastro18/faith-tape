@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T09:37:56.239Z",
- "run": "47077793890",
+ "at": "2026-12-03T10:08:51.857Z",
+ "run": "47082819656",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 382,
+   "ms": 79,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,45 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 32059,
+   "ms": 54019,
    "bases": 15,
-   "bars": 4996
+   "bars": 7131
   },
   "binanceus": {
    "ok": true,
-   "ms": 57184,
+   "ms": 80816,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 3994,
+   "tradesWritten": 17885,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 84029,
+   "ms": 130809,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 20822,
+   "bars": 39670,
    "candles": 0,
-   "failed": [],
-   "failedCount": 0
+   "failed": [
+    {
+     "base": "ZEC",
+     "status": 500
+    }
+   ],
+   "failedCount": 1
   }
  },
- "calls": 836,
- "http": [],
- "ms": 84072
+ "calls": 970,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  }
+ ],
+ "ms": 130849
 }
