@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T03:07:45.608Z",
- "run": "47025127671",
+ "at": "2026-12-03T03:38:02.156Z",
+ "run": "47029011431",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 229,
+   "ms": 313,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17736,
+   "ms": 17776,
    "bases": 15,
-   "bars": 1842
+   "bars": 2010
   },
   "coinbase": {
    "ok": true,
-   "ms": 21829,
+   "ms": 22633,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 10506,
+   "bars": 10104,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 75399,
+   "ms": 72477,
    "pairs": 260,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 617,
+   "tradesWritten": 452,
    "symbolsBehind": 0
   }
  },
- "calls": 685,
- "http": [],
- "ms": 75401
+ "calls": 688,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SEI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 72480
 }
