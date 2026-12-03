@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T17:37:55.910Z",
- "run": "47164425702",
+ "at": "2026-12-03T18:07:52.895Z",
+ "run": "47170111807",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 298,
+   "ms": 533,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,58 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 30949,
+   "ms": 29847,
    "bases": 15,
-   "bars": 4344
+   "bars": 4006
   },
   "coinbase": {
    "ok": true,
-   "ms": 53811,
+   "ms": 39020,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 21295,
+   "bars": 21387,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 90939,
+   "ms": 75755,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 2486,
+   "tradesWritten": 2012,
    "symbolsBehind": 0
   }
  },
- "calls": 794,
- "http": [],
- "ms": 90943
+ "calls": 796,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/FARTCOIN-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/LDO-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/UNI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 75761
 }
