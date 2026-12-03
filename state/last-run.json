@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T18:07:52.895Z",
- "run": "47170111807",
+ "at": "2026-12-03T18:37:57.083Z",
+ "run": "47175808082",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 533,
+   "ms": 82,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 29847,
+   "ms": 32013,
    "bases": 15,
-   "bars": 4006
+   "bars": 5257
   },
   "coinbase": {
    "ok": true,
-   "ms": 39020,
+   "ms": 56939,
    "bases": 136,
    "historyBases": 62,
    "historyBehind": 0,
-   "bars": 21387,
+   "bars": 29035,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 75755,
+   "ms": 79758,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 2012,
+   "tradesWritten": 5334,
    "symbolsBehind": 0
   }
  },
- "calls": 796,
+ "calls": 883,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -61,22 +61,58 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/FARTCOIN-USD/trades",
+   "path": "/products/BTC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/LDO-USD/trades",
+   "path": "/products/BTC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/UNI-USD/trades",
+   "path": "/products/EIGEN-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/KNC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/PNUT-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SNX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/XRP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 75761
+ "ms": 79761
 }
