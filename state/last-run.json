@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04T13:37:53.959Z",
- "run": "47345516067",
+ "at": "2026-12-04T14:07:48.865Z",
+ "run": "47350532275",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 394,
+   "ms": 285,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,70 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 27659,
+   "ms": 25413,
    "bases": 15,
-   "bars": 4242
+   "bars": 4041
   },
   "coinbase": {
    "ok": true,
-   "ms": 51601,
+   "ms": 40563,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 20897,
+   "bars": 19537,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 85733,
+   "ms": 83045,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 4083,
+   "tradesWritten": 2887,
    "symbolsBehind": 0
   }
  },
- "calls": 806,
- "http": [],
- "ms": 85736
+ "calls": 799,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ME-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/TOSHI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 83048
 }
