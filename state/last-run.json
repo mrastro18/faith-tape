@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T21:38:02.836Z",
- "run": "47430347264",
+ "at": "2026-12-04T22:07:58.056Z",
+ "run": "47435097141",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 221,
+   "ms": 372,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 32070,
+   "ms": 32057,
    "bases": 15,
-   "bars": 4346
+   "bars": 4204
   },
   "coinbase": {
    "ok": true,
-   "ms": 53992,
+   "ms": 56749,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 22861,
+   "bars": 24241,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56720,
+   "ms": 56846,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 4572,
+   "tradesWritten": 4959,
    "symbolsBehind": 0
   }
  },
- "calls": 857,
+ "calls": 860,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -61,34 +61,16 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
+   "path": "/products/CRV-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/FLOKI-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/KNC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ROSE-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TRAC-USD/trades",
+   "path": "/products/LDO-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 56722
+ "ms": 56849
 }
