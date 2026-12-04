@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T19:37:51.966Z",
- "run": "47410157781",
+ "at": "2026-12-04T20:08:01.670Z",
+ "run": "47415263879",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 189,
+   "ms": 184,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 29812,
+   "ms": 32003,
    "bases": 15,
-   "bars": 4461
+   "bars": 5168
   },
   "coinbase": {
    "ok": true,
-   "ms": 40607,
+   "ms": 48202,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 21955,
+   "bars": 23515,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79938,
+   "ms": 80201,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 2982,
+   "tradesWritten": 4502,
    "symbolsBehind": 0
   }
  },
- "calls": 815,
+ "calls": 856,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -67,16 +67,34 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/SHIB-USD/trades",
+   "path": "/products/BTC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/TRUMP-USD/trades",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/COMP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/XRP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79941
+ "ms": 80204
 }
