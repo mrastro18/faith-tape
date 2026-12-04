@@ -1851,14 +1851,14 @@
     "lastMs": 1796276677379
    },
    "AAVEUSD": {
-    "id": 80472,
+    "id": 80494,
     "caughtUp": true,
-    "lastMs": 1796424517786
+    "lastMs": 1796426935185
    },
    "AAVEUSDT": {
-    "id": 917135,
+    "id": 917147,
     "caughtUp": true,
-    "lastMs": 1796425699561
+    "lastMs": 1796426935188
    },
    "ACHUSDT": {
     "id": 281707,
@@ -1866,19 +1866,19 @@
     "lastMs": 1796406728570
    },
    "ADAUSD": {
-    "id": 1035594,
+    "id": 1036219,
     "caughtUp": true,
-    "lastMs": 1796425715320
+    "lastMs": 1796427502119
    },
    "ADAUSDC": {
-    "id": 78662,
+    "id": 78667,
     "caughtUp": true,
-    "lastMs": 1796424632884
+    "lastMs": 1796427106808
    },
    "ADAUSDT": {
-    "id": 9331064,
+    "id": 9331743,
     "caughtUp": true,
-    "lastMs": 1796425721275
+    "lastMs": 1796427507879
    },
    "ADXUSDT": {
     "id": 12453,
@@ -1896,19 +1896,19 @@
     "lastMs": 1796424551088
    },
    "ALGOUSDT": {
-    "id": 605355,
+    "id": 605447,
     "caughtUp": true,
-    "lastMs": 1796425697843
+    "lastMs": 1796427424183
    },
    "ALICEUSDT": {
-    "id": 22173,
+    "id": 22175,
     "caughtUp": true,
-    "lastMs": 1796424456698
+    "lastMs": 1796425771317
    },
    "ALPINEUSDT": {
-    "id": 41703,
+    "id": 41707,
     "caughtUp": true,
-    "lastMs": 1796424028304
+    "lastMs": 1796425976387
    },
    "ANIMEUSDT": {
     "id": 1998,
@@ -1921,9 +1921,9 @@
     "lastMs": 1796424511336
    },
    "APEUSDT": {
-    "id": 2045957,
+    "id": 2045963,
     "caughtUp": true,
-    "lastMs": 1796424517739
+    "lastMs": 1796426241239
    },
    "API3USDT": {
     "id": 103609,
@@ -1931,14 +1931,14 @@
     "lastMs": 1796424439337
    },
    "APTUSDT": {
-    "id": 161884,
+    "id": 161887,
     "caughtUp": true,
-    "lastMs": 1796425633232
+    "lastMs": 1796426264603
    },
    "ARBUSDT": {
-    "id": 127206,
+    "id": 127214,
     "caughtUp": true,
-    "lastMs": 1796424886783
+    "lastMs": 1796426676528
    },
    "ASTERUSDT": {
     "id": 41725,
@@ -1951,19 +1951,19 @@
     "lastMs": 1796392883546
    },
    "ATOMUSD": {
-    "id": 394774,
+    "id": 394775,
     "caughtUp": true,
-    "lastMs": 1796424621411
+    "lastMs": 1796425771382
    },
    "ATOMUSDT": {
-    "id": 4195074,
+    "id": 4195077,
     "caughtUp": true,
-    "lastMs": 1796425618337
+    "lastMs": 1796425771382
    },
    "AUDIOUSDT": {
-    "id": 165016,
+    "id": 165018,
     "caughtUp": true,
-    "lastMs": 1796424667880
+    "lastMs": 1796427513441
    },
    "AUSDT": {
     "id": 8985,
@@ -1971,14 +1971,14 @@
     "lastMs": 1796424431705
    },
    "AVAXUSD": {
-    "id": 368621,
+    "id": 368717,
     "caughtUp": true,
-    "lastMs": 1796425646262
+    "lastMs": 1796427511548
    },
    "AVAXUSDT": {
-    "id": 2506374,
+    "id": 2506448,
     "caughtUp": true,
-    "lastMs": 1796425686532
+    "lastMs": 1796427425569
    },
    "AVNTUSDT": {
     "id": 24780,
@@ -2001,19 +2001,19 @@
     "lastMs": 1796425680791
    },
    "BATUSDT": {
-    "id": 1263223,
+    "id": 1263236,
     "caughtUp": true,
-    "lastMs": 1796424480158
+    "lastMs": 1796426343048
    },
    "BCHUSD": {
-    "id": 117336,
+    "id": 117337,
     "caughtUp": true,
-    "lastMs": 1796425705894
+    "lastMs": 1796426659937
    },
    "BCHUSDT": {
-    "id": 2004042,
+    "id": 2004044,
     "caughtUp": true,
-    "lastMs": 1796425707033
+    "lastMs": 1796426659939
    },
    "BERTUSDT": {
     "id": 933,
@@ -2021,9 +2021,9 @@
     "lastMs": 1796329857953
    },
    "BICOUSDT": {
-    "id": 69958,
+    "id": 69959,
     "caughtUp": true,
-    "lastMs": 1796424667889
+    "lastMs": 1796426171396
    },
    "BLURUSDT": {
     "id": 20500,
@@ -2036,14 +2036,14 @@
     "lastMs": 1795795652393
    },
    "BNBUSD": {
-    "id": 1031741,
+    "id": 1032217,
     "caughtUp": true,
-    "lastMs": 1796425726441
+    "lastMs": 1796427510021
    },
    "BNBUSDT": {
-    "id": 6277267,
+    "id": 6277554,
     "caughtUp": true,
-    "lastMs": 1796425716900
+    "lastMs": 1796427490500
    },
    "BNTUSDT": {
     "id": 25186,
@@ -2051,9 +2051,9 @@
     "lastMs": 1796424542538
    },
    "BONKUSD": {
-    "id": 40129,
+    "id": 40130,
     "caughtUp": true,
-    "lastMs": 1796424987032
+    "lastMs": 1796426401333
    },
    "BONKUSDT": {
     "id": 222811,
@@ -2076,9 +2076,9 @@
     "lastMs": 1776866987411
    },
    "BTCUSDC": {
-    "id": 10983542,
+    "id": 10984665,
     "caughtUp": true,
-    "lastMs": 1796425722924
+    "lastMs": 1796427505287
    },
    "BTCUSDT": {
     "id": 29632126,
@@ -2111,14 +2111,14 @@
     "lastMs": 1796425627162
    },
    "CHZUSDT": {
-    "id": 190923,
+    "id": 190938,
     "caughtUp": true,
-    "lastMs": 1796424551863
+    "lastMs": 1796425864218
    },
    "COMPUSDT": {
-    "id": 961260,
+    "id": 961273,
     "caughtUp": true,
-    "lastMs": 1796425305381
+    "lastMs": 1796426420412
    },
    "COTIUSDT": {
     "id": 108708,
@@ -2126,84 +2126,84 @@
     "lastMs": 1796424531532
    },
    "CRVUSD": {
-    "id": 87008,
+    "id": 87018,
     "caughtUp": true,
-    "lastMs": 1796425650497
+    "lastMs": 1796425840980
    },
    "CRVUSDT": {
-    "id": 754002,
+    "id": 754008,
     "caughtUp": true,
-    "lastMs": 1796425650495
+    "lastMs": 1796425742413
    },
    "CTSIUSDT": {
-    "id": 130050,
+    "id": 130055,
     "caughtUp": true,
-    "lastMs": 1796425660884
+    "lastMs": 1796426671175
    },
    "DASHUSDT": {
-    "id": 201699,
+    "id": 201736,
     "caughtUp": true,
-    "lastMs": 1796425726327
+    "lastMs": 1796427509754
    },
    "DGBUSD": {
-    "id": 47168,
+    "id": 47171,
     "caughtUp": true,
-    "lastMs": 1796416577730
+    "lastMs": 1796427170439
    },
    "DGBUSDT": {
-    "id": 168452,
+    "id": 168455,
     "caughtUp": true,
-    "lastMs": 1796425667799
+    "lastMs": 1796427170441
    },
    "DIAUSDT": {
-    "id": 27660,
+    "id": 27663,
     "caughtUp": true,
-    "lastMs": 1796424542267
+    "lastMs": 1796426679467
    },
    "DOGEUSD": {
-    "id": 604230,
+    "id": 604637,
     "caughtUp": true,
-    "lastMs": 1796425730349
+    "lastMs": 1796427507885
    },
    "DOGEUSDT": {
-    "id": 12770538,
+    "id": 12771123,
     "caughtUp": true,
-    "lastMs": 1796425700983
+    "lastMs": 1796427500244
    },
    "DOODUSDT": {
-    "id": 10675,
+    "id": 10676,
     "caughtUp": true,
-    "lastMs": 1796424532449
+    "lastMs": 1796426174924
    },
    "DOTUSD": {
-    "id": 179501,
+    "id": 179508,
     "caughtUp": true,
-    "lastMs": 1796424551311
+    "lastMs": 1796426509842
    },
    "DOTUSDT": {
-    "id": 895912,
+    "id": 895930,
     "caughtUp": true,
-    "lastMs": 1796425632794
+    "lastMs": 1796426778785
    },
    "DUSKUSDT": {
-    "id": 120098,
+    "id": 120169,
     "caughtUp": true,
-    "lastMs": 1796425709352
+    "lastMs": 1796427492281
    },
    "EGLDUSDT": {
-    "id": 2187196,
+    "id": 2187197,
     "caughtUp": true,
-    "lastMs": 1796425693537
+    "lastMs": 1796425750827
    },
    "EIGENUSDT": {
-    "id": 3898,
+    "id": 3899,
     "caughtUp": true,
-    "lastMs": 1796425614888
+    "lastMs": 1796425791391
    },
    "ENAUSDT": {
-    "id": 22348,
+    "id": 22366,
     "caughtUp": true,
-    "lastMs": 1796425693781
+    "lastMs": 1796426460616
    },
    "ENJUSDT": {
     "id": 225452,
@@ -2221,14 +2221,14 @@
     "lastMs": 1796424435973
    },
    "ETCUSD": {
-    "id": 137593,
+    "id": 137594,
     "caughtUp": true,
-    "lastMs": 1796419551291
+    "lastMs": 1796425766560
    },
    "ETCUSDT": {
-    "id": 2351968,
+    "id": 2351973,
     "caughtUp": true,
-    "lastMs": 1796425669260
+    "lastMs": 1796427233433
    },
    "ETHUSD": {
     "id": 8727592,
@@ -2236,9 +2236,9 @@
     "lastMs": 1777345352249
    },
    "ETHUSDC": {
-    "id": 1065064,
+    "id": 1065521,
     "caughtUp": true,
-    "lastMs": 1796425717342
+    "lastMs": 1796427516527
    },
    "ETHUSDT": {
     "id": 17663562,
@@ -2251,19 +2251,19 @@
     "lastMs": 1796424430183
    },
    "FETUSD": {
-    "id": 305952,
+    "id": 305962,
     "caughtUp": true,
-    "lastMs": 1796424530184
+    "lastMs": 1796426483004
    },
    "FETUSDT": {
-    "id": 1207600,
+    "id": 1207607,
     "caughtUp": true,
-    "lastMs": 1796425617408
+    "lastMs": 1796427445278
    },
    "FILUSDT": {
-    "id": 540456,
+    "id": 540463,
     "caughtUp": true,
-    "lastMs": 1796424757594
+    "lastMs": 1796427002722
    },
    "FLOKIUSD": {
     "id": 39796,
@@ -2271,14 +2271,14 @@
     "lastMs": 1796425029586
    },
    "FLOKIUSDT": {
-    "id": 773842,
+    "id": 773845,
     "caughtUp": true,
-    "lastMs": 1796425631073
+    "lastMs": 1796426241704
    },
    "FLOWUSDT": {
-    "id": 75030,
+    "id": 75032,
     "caughtUp": true,
-    "lastMs": 1796345567028
+    "lastMs": 1796426171390
    },
    "FLUXUSDT": {
     "id": 297647,
@@ -2291,9 +2291,9 @@
     "lastMs": 1796408597357
    },
    "FORTUSDT": {
-    "id": 67367,
+    "id": 67374,
     "caughtUp": true,
-    "lastMs": 1796425310122
+    "lastMs": 1796427055202
    },
    "GALAUSD": {
     "id": 291342,
@@ -2301,9 +2301,9 @@
     "lastMs": 1796424542435
    },
    "GALAUSDT": {
-    "id": 757716,
+    "id": 757718,
     "caughtUp": true,
-    "lastMs": 1796425631244
+    "lastMs": 1796426410365
    },
    "GASUSDT": {
     "id": 1094,
@@ -2311,19 +2311,19 @@
     "lastMs": 1795109533742
    },
    "GIGAUSDT": {
-    "id": 11409,
+    "id": 11410,
     "caughtUp": true,
-    "lastMs": 1796416227663
+    "lastMs": 1796426176495
    },
    "GLMUSDT": {
-    "id": 26317,
+    "id": 26318,
     "caughtUp": true,
-    "lastMs": 1796424230182
+    "lastMs": 1796426176487
    },
    "GRAMUSDT": {
-    "id": 2836,
+    "id": 2838,
     "caughtUp": true,
-    "lastMs": 1796424434641
+    "lastMs": 1796426908362
    },
    "GRTUSD": {
     "id": 229168,
@@ -2331,14 +2331,14 @@
     "lastMs": 1796424550042
    },
    "GRTUSDT": {
-    "id": 254756,
+    "id": 254757,
     "caughtUp": true,
-    "lastMs": 1796425619402
+    "lastMs": 1796425972217
    },
    "GTCUSDT": {
-    "id": 38436,
+    "id": 38438,
     "caughtUp": true,
-    "lastMs": 1796424944182
+    "lastMs": 1796427138814
    },
    "GUSDT": {
     "id": 28161,
@@ -2346,34 +2346,34 @@
     "lastMs": 1796425631298
    },
    "HBARUSD": {
-    "id": 388075,
+    "id": 388281,
     "caughtUp": true,
-    "lastMs": 1796425686766
+    "lastMs": 1796427514069
    },
    "HBARUSDT": {
-    "id": 663200,
+    "id": 663345,
     "caughtUp": true,
-    "lastMs": 1796425681368
+    "lastMs": 1796427446358
    },
    "HYPEUSD": {
-    "id": 254681,
+    "id": 254767,
     "caughtUp": true,
-    "lastMs": 1796425694867
+    "lastMs": 1796427521011
    },
    "HYPEUSDT": {
-    "id": 219497,
+    "id": 219532,
     "caughtUp": true,
-    "lastMs": 1796425693784
+    "lastMs": 1796427481596
    },
    "ICPUSD": {
-    "id": 99042,
+    "id": 99051,
     "caughtUp": true,
-    "lastMs": 1796425641204
+    "lastMs": 1796426848740
    },
    "ICPUSDT": {
-    "id": 464374,
+    "id": 464378,
     "caughtUp": true,
-    "lastMs": 1796425640012
+    "lastMs": 1796426557330
    },
    "ILVUSDT": {
     "id": 51125,
@@ -2381,14 +2381,14 @@
     "lastMs": 1796424423425
    },
    "IMXUSDT": {
-    "id": 267652,
+    "id": 267653,
     "caughtUp": true,
-    "lastMs": 1796424515859
+    "lastMs": 1796425774168
    },
    "INJUSDT": {
-    "id": 20158,
+    "id": 20182,
     "caughtUp": true,
-    "lastMs": 1796425522726
+    "lastMs": 1796427257296
    },
    "IOSTUSDT": {
     "id": 15890,
@@ -2396,14 +2396,14 @@
     "lastMs": 1796259717035
    },
    "IOTAUSD": {
-    "id": 87455,
+    "id": 87457,
     "caughtUp": true,
-    "lastMs": 1796425625182
+    "lastMs": 1796426290417
    },
    "IOTAUSDT": {
-    "id": 343375,
+    "id": 343378,
     "caughtUp": true,
-    "lastMs": 1796425624948
+    "lastMs": 1796426066667
    },
    "IOTXUSDT": {
     "id": 29911,
@@ -2411,9 +2411,9 @@
     "lastMs": 1796420698169
    },
    "JTOUSDT": {
-    "id": 3694,
+    "id": 3695,
     "caughtUp": true,
-    "lastMs": 1796424431211
+    "lastMs": 1796425766436
    },
    "JUPUSD": {
     "id": 29633,
@@ -2421,24 +2421,24 @@
     "lastMs": 1796414624314
    },
    "JUPUSDT": {
-    "id": 34479,
+    "id": 34480,
     "caughtUp": true,
-    "lastMs": 1796424517208
+    "lastMs": 1796426546128
    },
    "KAITOUSDT": {
-    "id": 5050,
+    "id": 5056,
     "caughtUp": true,
-    "lastMs": 1796424444233
+    "lastMs": 1796426205264
    },
    "KAVAUSDT": {
-    "id": 90807,
+    "id": 90809,
     "caughtUp": true,
-    "lastMs": 1796409280480
+    "lastMs": 1796425853332
    },
    "KNCUSDT": {
-    "id": 812121,
+    "id": 812124,
     "caughtUp": true,
-    "lastMs": 1796425638770
+    "lastMs": 1796426041130
    },
    "KSMUSDT": {
     "id": 65168,
@@ -2446,9 +2446,9 @@
     "lastMs": 1796424443530
    },
    "LAYERUSDT": {
-    "id": 1016,
+    "id": 1019,
     "caughtUp": true,
-    "lastMs": 1796424680414
+    "lastMs": 1796427071384
    },
    "LAZIOUSDT": {
     "id": 87809,
@@ -2461,14 +2461,14 @@
     "lastMs": 1796424533492
    },
    "LINKUSD": {
-    "id": 478384,
+    "id": 478577,
     "caughtUp": true,
-    "lastMs": 1796425731890
+    "lastMs": 1796427503787
    },
    "LINKUSDT": {
-    "id": 1360234,
+    "id": 1360573,
     "caughtUp": true,
-    "lastMs": 1796425736975
+    "lastMs": 1796427523495
    },
    "LMWRUSDT": {
     "id": 1999,
@@ -2476,19 +2476,19 @@
     "lastMs": 1796425632416
    },
    "LOFIUSDT": {
-    "id": 2497,
+    "id": 2501,
     "caughtUp": true,
-    "lastMs": 1796425011902
+    "lastMs": 1796425986827
    },
    "LPTUSD": {
-    "id": 58885,
+    "id": 58890,
     "caughtUp": true,
-    "lastMs": 1796424435170
+    "lastMs": 1796425889689
    },
    "LPTUSDT": {
-    "id": 268390,
+    "id": 268394,
     "caughtUp": true,
-    "lastMs": 1796424470659
+    "lastMs": 1796426204204
    },
    "LSKUSDT": {
     "id": 28409,
@@ -2496,19 +2496,19 @@
     "lastMs": 1795998380600
    },
    "LTCUSD": {
-    "id": 488188,
+    "id": 488283,
     "caughtUp": true,
-    "lastMs": 1796424740592
+    "lastMs": 1796427320317
    },
    "LTCUSDT": {
-    "id": 4275939,
+    "id": 4276565,
     "caughtUp": true,
-    "lastMs": 1796425739998
+    "lastMs": 1796427527331
    },
    "MAGICUSDT": {
-    "id": 8069,
+    "id": 8072,
     "caughtUp": true,
-    "lastMs": 1796424518118
+    "lastMs": 1796426126161
    },
    "MANAUSDT": {
     "id": 426655,
@@ -2516,9 +2516,9 @@
     "lastMs": 1796424544710
    },
    "MASKUSDT": {
-    "id": 98690,
+    "id": 98696,
     "caughtUp": true,
-    "lastMs": 1796424422469
+    "lastMs": 1796426443779
    },
    "METISUSDT": {
     "id": 1989,
@@ -2541,24 +2541,24 @@
     "lastMs": 1795973419024
    },
    "MOODENGUSDT": {
-    "id": 2707,
+    "id": 2708,
     "caughtUp": true,
-    "lastMs": 1796425627516
+    "lastMs": 1796427304889
    },
    "NEARUSD": {
-    "id": 180879,
+    "id": 180898,
     "caughtUp": true,
-    "lastMs": 1796425688918
+    "lastMs": 1796427360379
    },
    "NEARUSDT": {
-    "id": 622179,
+    "id": 622206,
     "caughtUp": true,
-    "lastMs": 1796425688924
+    "lastMs": 1796427211978
    },
    "NEIROUSDT": {
-    "id": 9143,
+    "id": 9145,
     "caughtUp": true,
-    "lastMs": 1796424683781
+    "lastMs": 1796426970490
    },
    "NEOUSDT": {
     "id": 1206440,
@@ -2576,9 +2576,9 @@
     "lastMs": 1796212185718
    },
    "NPCUSDT": {
-    "id": 50459,
+    "id": 50493,
     "caughtUp": true,
-    "lastMs": 1796425137306
+    "lastMs": 1796427495063
    },
    "OCEANUSDT": {
     "id": 145512,
@@ -2591,19 +2591,19 @@
     "lastMs": 1796424485190
    },
    "ONDOUSDT": {
-    "id": 28886,
+    "id": 28891,
     "caughtUp": true,
-    "lastMs": 1796425627240
+    "lastMs": 1796426620965
    },
    "ONEUSD": {
-    "id": 146699,
+    "id": 146701,
     "caughtUp": true,
-    "lastMs": 1796425468526
+    "lastMs": 1796426632890
    },
    "ONEUSDT": {
-    "id": 5215685,
+    "id": 5215691,
     "caughtUp": true,
-    "lastMs": 1796425468292
+    "lastMs": 1796425915022
    },
    "ONGUSDT": {
     "id": 13367,
@@ -2631,9 +2631,9 @@
     "lastMs": 1795973403498
    },
    "ORCAUSDT": {
-    "id": 1357,
+    "id": 1360,
     "caughtUp": true,
-    "lastMs": 1796425638583
+    "lastMs": 1796427096360
    },
    "PAXGUSDT": {
     "id": 137423,
@@ -2641,39 +2641,39 @@
     "lastMs": 1796416540801
    },
    "PENGUUSDT": {
-    "id": 116637,
+    "id": 117016,
     "caughtUp": true,
-    "lastMs": 1796425743149
+    "lastMs": 1796427524987
    },
    "PEPEUSD": {
-    "id": 89102,
+    "id": 89120,
     "caughtUp": true,
-    "lastMs": 1796425723448
+    "lastMs": 1796427404346
    },
    "PEPEUSDT": {
-    "id": 222267,
+    "id": 222272,
     "caughtUp": true,
-    "lastMs": 1796425650223
+    "lastMs": 1796425840115
    },
    "PNUTUSDT": {
-    "id": 12201,
+    "id": 12202,
     "caughtUp": true,
-    "lastMs": 1796424502565
+    "lastMs": 1796425753287
    },
    "POLUSD": {
-    "id": 16318,
+    "id": 16322,
     "caughtUp": true,
-    "lastMs": 1796424430858
+    "lastMs": 1796426717760
    },
    "POLUSDT": {
-    "id": 78931,
+    "id": 78942,
     "caughtUp": true,
-    "lastMs": 1796424509589
+    "lastMs": 1796427300529
    },
    "POLYXUSDT": {
-    "id": 69850,
+    "id": 69851,
     "caughtUp": true,
-    "lastMs": 1796425624342
+    "lastMs": 1796427317021
    },
    "POPCATUSDT": {
     "id": 3001,
@@ -2691,9 +2691,9 @@
     "lastMs": 1796398338155
    },
    "PUMPUSDT": {
-    "id": 192255,
+    "id": 192928,
     "caughtUp": true,
-    "lastMs": 1796425746455
+    "lastMs": 1796427531284
    },
    "PURRUSDT": {
     "id": 4469,
@@ -2701,9 +2701,9 @@
     "lastMs": 1796424504936
    },
    "QNTUSDT": {
-    "id": 101130,
+    "id": 101148,
     "caughtUp": true,
-    "lastMs": 1796425609330
+    "lastMs": 1796427439153
    },
    "QTUMUSDT": {
     "id": 833172,
@@ -2721,14 +2721,14 @@
     "lastMs": 1796392823556
    },
    "REEFUSDT": {
-    "id": 71993,
+    "id": 71995,
     "caughtUp": true,
-    "lastMs": 1796406519804
+    "lastMs": 1796426197209
    },
    "RENDERUSD": {
-    "id": 19899,
+    "id": 19902,
     "caughtUp": true,
-    "lastMs": 1796425744077
+    "lastMs": 1796425795616
    },
    "RENDERUSDT": {
     "id": 166216,
@@ -2746,9 +2746,9 @@
     "lastMs": 1796424749715
    },
    "RLCUSDT": {
-    "id": 49634,
+    "id": 49636,
     "caughtUp": true,
-    "lastMs": 1796299805793
+    "lastMs": 1796426712923
    },
    "ROSEUSDT": {
     "id": 395965,
@@ -2756,14 +2756,14 @@
     "lastMs": 1796425637242
    },
    "RVNUSD": {
-    "id": 62226,
+    "id": 62237,
     "caughtUp": true,
-    "lastMs": 1796425733541
+    "lastMs": 1796427323094
    },
    "RVNUSDT": {
-    "id": 219581,
+    "id": 219591,
     "caughtUp": true,
-    "lastMs": 1796425621985
+    "lastMs": 1796427495037
    },
    "SANDUSD": {
     "id": 51062,
@@ -2781,34 +2781,34 @@
     "lastMs": 1796311710050
    },
    "SEIUSDT": {
-    "id": 8295,
+    "id": 8298,
     "caughtUp": true,
-    "lastMs": 1796419106785
+    "lastMs": 1796427231340
    },
    "SHIBUSD": {
-    "id": 215113,
+    "id": 215117,
     "caughtUp": true,
-    "lastMs": 1796425612115
+    "lastMs": 1796427510387
    },
    "SHIBUSDT": {
-    "id": 8377204,
+    "id": 8377209,
     "caughtUp": true,
-    "lastMs": 1796425615394
+    "lastMs": 1796426278422
    },
    "SKLUSDT": {
-    "id": 52942,
+    "id": 52943,
     "caughtUp": true,
-    "lastMs": 1796400008635
+    "lastMs": 1796426201015
    },
    "SKYUSDT": {
-    "id": 7938,
+    "id": 7944,
     "caughtUp": true,
-    "lastMs": 1796425618334
+    "lastMs": 1796426194611
    },
    "SLPUSDT": {
-    "id": 106466,
+    "id": 106469,
     "caughtUp": true,
-    "lastMs": 1796396706664
+    "lastMs": 1796426305041
    },
    "SNXUSDT": {
     "id": 290747,
@@ -2816,14 +2816,14 @@
     "lastMs": 1796424529879
    },
    "SOLUSD": {
-    "id": 1518144,
+    "id": 1523141,
     "caughtUp": true,
-    "lastMs": 1796425760368
+    "lastMs": 1796427544769
    },
    "SOLUSDC": {
-    "id": 248910,
+    "id": 249970,
     "caughtUp": true,
-    "lastMs": 1796425750276
+    "lastMs": 1796427535158
    },
    "SOLUSDT": {
     "id": 11307617,
@@ -2836,19 +2836,19 @@
     "lastMs": 1796424499856
    },
    "STORJUSDT": {
-    "id": 1791823,
+    "id": 1791824,
     "caughtUp": true,
-    "lastMs": 1796339127049
+    "lastMs": 1796426201013
    },
    "SUIUSD": {
-    "id": 82059,
+    "id": 82350,
     "caughtUp": true,
-    "lastMs": 1796425747199
+    "lastMs": 1796427535104
    },
    "SUIUSDT": {
-    "id": 547569,
+    "id": 548085,
     "caughtUp": true,
-    "lastMs": 1796425706193
+    "lastMs": 1796427536629
    },
    "SUSD": {
     "id": 6576,
@@ -2856,9 +2856,9 @@
     "lastMs": 1796424505687
    },
    "SUSDT": {
-    "id": 12919,
+    "id": 12922,
     "caughtUp": true,
-    "lastMs": 1796425641537
+    "lastMs": 1796427322242
    },
    "SUSHIUSD": {
     "id": 44374,
@@ -2866,9 +2866,9 @@
     "lastMs": 1796424440887
    },
    "SUSHIUSDT": {
-    "id": 163633,
+    "id": 163636,
     "caughtUp": true,
-    "lastMs": 1796424551728
+    "lastMs": 1796426700362
    },
    "SYSUSDT": {
     "id": 70760,
@@ -2876,24 +2876,24 @@
     "lastMs": 1796336858693
    },
    "TFUELUSDT": {
-    "id": 233640,
+    "id": 233643,
     "caughtUp": true,
-    "lastMs": 1796425694080
+    "lastMs": 1796426427137
    },
    "THETAUSD": {
-    "id": 69255,
+    "id": 69313,
     "caughtUp": true,
-    "lastMs": 1796425681796
+    "lastMs": 1796427273349
    },
    "THETAUSDT": {
-    "id": 296162,
+    "id": 296207,
     "caughtUp": true,
-    "lastMs": 1796425680748
+    "lastMs": 1796427273350
    },
    "TIAUSDT": {
-    "id": 4515,
+    "id": 4516,
     "caughtUp": true,
-    "lastMs": 1796424436713
+    "lastMs": 1796426969133
    },
    "TLMUSDT": {
     "id": 51979,
@@ -2901,14 +2901,14 @@
     "lastMs": 1796401046862
    },
    "TOSHIUSDT": {
-    "id": 11212,
+    "id": 11220,
     "caughtUp": true,
-    "lastMs": 1796425647852
+    "lastMs": 1796427531650
    },
    "TRACUSDT": {
-    "id": 38288,
+    "id": 38291,
     "caughtUp": true,
-    "lastMs": 1796423094053
+    "lastMs": 1796426171390
    },
    "TROLLUSDT": {
     "id": 8201,
@@ -2916,14 +2916,14 @@
     "lastMs": 1796425602883
    },
    "TRUMPUSD": {
-    "id": 27162,
+    "id": 27190,
     "caughtUp": true,
-    "lastMs": 1796425751346
+    "lastMs": 1796425795332
    },
    "TRUMPUSDT": {
-    "id": 97952,
+    "id": 97972,
     "caughtUp": true,
-    "lastMs": 1796425750805
+    "lastMs": 1796425795770
    },
    "TRXUSD": {
     "id": 101281,
@@ -2931,9 +2931,9 @@
     "lastMs": 1796424340247
    },
    "TRXUSDT": {
-    "id": 185561,
+    "id": 185566,
     "caughtUp": true,
-    "lastMs": 1796425295447
+    "lastMs": 1796427315382
    },
    "TURBOUSDT": {
     "id": 21780,
@@ -2951,14 +2951,14 @@
     "lastMs": 1796287398827
    },
    "UNIUSD": {
-    "id": 82513,
+    "id": 82524,
     "caughtUp": true,
-    "lastMs": 1796425741940
+    "lastMs": 1796427535146
    },
    "UNIUSDT": {
-    "id": 2073061,
+    "id": 2073068,
     "caughtUp": true,
-    "lastMs": 1796425679822
+    "lastMs": 1796427382702
    },
    "USD1USDT": {
     "id": 2529,
@@ -2966,19 +2966,19 @@
     "lastMs": 1796353459626
    },
    "USDCUSD": {
-    "id": 502580,
+    "id": 503938,
     "caughtUp": true,
-    "lastMs": 1796425752160
+    "lastMs": 1796427537794
    },
    "USDCUSDT": {
-    "id": 1137400,
+    "id": 1137668,
     "caughtUp": true,
-    "lastMs": 1796425752160
+    "lastMs": 1796427536971
    },
    "USDUCUSDT": {
-    "id": 15760,
+    "id": 15764,
     "caughtUp": true,
-    "lastMs": 1796425750160
+    "lastMs": 1796426782274
    },
    "USELESSUSDT": {
     "id": 6114,
@@ -2986,24 +2986,24 @@
     "lastMs": 1796410703170
    },
    "VELOUSDT": {
-    "id": 5758,
+    "id": 5767,
     "caughtUp": true,
-    "lastMs": 1796425741805
+    "lastMs": 1796426817864
    },
    "VETUSD": {
-    "id": 453613,
+    "id": 453616,
     "caughtUp": true,
-    "lastMs": 1796425751843
+    "lastMs": 1796426482735
    },
    "VETUSDT": {
-    "id": 5981361,
+    "id": 5981369,
     "caughtUp": true,
-    "lastMs": 1796425752163
+    "lastMs": 1796427228546
    },
    "VIRTUALUSDT": {
-    "id": 12123,
+    "id": 12124,
     "caughtUp": true,
-    "lastMs": 1796425752504
+    "lastMs": 1796426156317
    },
    "VOXELUSDT": {
     "id": 142709,
@@ -3011,19 +3011,19 @@
     "lastMs": 1796415463391
    },
    "VTHOUSD": {
-    "id": 86860,
+    "id": 86861,
     "caughtUp": true,
-    "lastMs": 1796419623465
+    "lastMs": 1796426260918
    },
    "VTHOUSDT": {
-    "id": 4136887,
+    "id": 4136891,
     "caughtUp": true,
-    "lastMs": 1796425680730
+    "lastMs": 1796426197757
    },
    "WAXPUSDT": {
-    "id": 191798,
+    "id": 191802,
     "caughtUp": true,
-    "lastMs": 1796192303698
+    "lastMs": 1796426760777
    },
    "WIFUSDT": {
     "id": 30873,
@@ -3036,9 +3036,9 @@
     "lastMs": 1796424435271
    },
    "WLFIUSDT": {
-    "id": 20472,
+    "id": 20475,
     "caughtUp": true,
-    "lastMs": 1796425750419
+    "lastMs": 1796425875478
    },
    "WODUSDT": {
     "id": 3615,
@@ -3046,34 +3046,34 @@
     "lastMs": 1796416753506
    },
    "XDCUSDT": {
-    "id": 45184,
+    "id": 45188,
     "caughtUp": true,
-    "lastMs": 1796424893501
+    "lastMs": 1796426493838
    },
    "XECUSDT": {
-    "id": 58208,
+    "id": 58214,
     "caughtUp": true,
-    "lastMs": 1796425757902
+    "lastMs": 1796427342110
    },
    "XLMUSD": {
-    "id": 278030,
+    "id": 278203,
     "caughtUp": true,
-    "lastMs": 1796425758070
+    "lastMs": 1796427542525
    },
    "XLMUSDT": {
-    "id": 3084992,
+    "id": 3085162,
     "caughtUp": true,
-    "lastMs": 1796425758070
+    "lastMs": 1796427542525
    },
    "XNOUSDT": {
-    "id": 62275,
+    "id": 62277,
     "caughtUp": true,
-    "lastMs": 1796425702311
+    "lastMs": 1796427378043
    },
    "XRPUSD": {
-    "id": 708979,
+    "id": 713301,
     "caughtUp": true,
-    "lastMs": 1796425759865
+    "lastMs": 1796427544736
    },
    "XTZUSDT": {
     "id": 67669,
@@ -3081,19 +3081,19 @@
     "lastMs": 1796425751839
    },
    "YFIUSDT": {
-    "id": 209123,
+    "id": 209125,
     "caughtUp": true,
-    "lastMs": 1796424401164
+    "lastMs": 1796426854032
    },
    "ZECUSD": {
-    "id": 109049,
+    "id": 109296,
     "caughtUp": true,
-    "lastMs": 1796425757730
+    "lastMs": 1796427537301
    },
    "ZENUSDT": {
-    "id": 924112,
+    "id": 924115,
     "caughtUp": true,
-    "lastMs": 1796425588755
+    "lastMs": 1796425954476
    },
    "ZILUSD": {
     "id": 151706,
@@ -7665,143 +7665,143 @@
   },
   "productsDay": "2026-12-04",
   "cursors": {
-   "BTC": 1163744714,
-   "ETH": 860635604,
-   "SOL": 364662634,
-   "USDT": 150351108,
-   "1INCH": 7306384,
-   "AAVE": 69202009,
-   "ACH": 31083493,
-   "ADA": 172737216,
-   "ALGO": 81875284,
-   "ALICE": 1692251,
-   "ANKR": 23247172,
-   "APE": 22785469,
-   "API3": 7588523,
-   "APT": 16306776,
-   "ARB": 23513474,
-   "ASTER": 922176,
-   "ATOM": 63385550,
-   "AUDIO": 2834734,
-   "AVAX": 73638978,
-   "AVNT": 14960422,
-   "AXL": 5688090,
-   "AXS": 13117928,
-   "BAND": 11883626,
-   "BAT": 9875712,
-   "BCH": 82982756,
-   "BICO": 6409240,
-   "BLUR": 6413830,
-   "BNB": 4145922,
-   "BNT": 7945708,
-   "BONK": 51977156,
-   "BTRST": 4521140,
-   "CAKE": 1140275,
-   "CELR": 1233147,
-   "CHZ": 11846234,
-   "COMP": 32116974,
-   "COTI": 10996891,
-   "CRV": 40561442,
-   "CTSI": 12265704,
-   "DASH": 19101208,
-   "DIA": 4437257,
-   "DOGE": 176455292,
-   "DOOD": 485288,
-   "DOT": 57596431,
-   "EGLD": 2824271,
-   "EIGEN": 5251826,
-   "ENA": 12079291,
-   "ENS": 12535637,
-   "ETC": 41998962,
-   "FARTCOIN": 17132899,
-   "FET": 57460064,
-   "FIL": 37281180,
-   "FLOKI": 2727230,
-   "FLOW": 3558803,
-   "FORT": 5781611,
+   "BTC": 1164136040,
+   "ETH": 860687351,
+   "SOL": 364693741,
+   "USDT": 150355356,
+   "1INCH": 7306454,
+   "AAVE": 69206921,
+   "ACH": 31083656,
+   "ADA": 172743320,
+   "ALGO": 81878349,
+   "ALICE": 1692297,
+   "ANKR": 23247229,
+   "APE": 22785746,
+   "API3": 7588565,
+   "APT": 16308731,
+   "ARB": 23514864,
+   "ASTER": 923524,
+   "ATOM": 63387050,
+   "AUDIO": 2834765,
+   "AVAX": 73646697,
+   "AVNT": 14960907,
+   "AXL": 5688214,
+   "AXS": 13118071,
+   "BAND": 11883652,
+   "BAT": 9875991,
+   "BCH": 82985266,
+   "BICO": 6409528,
+   "BLUR": 6414030,
+   "BNB": 4148160,
+   "BNT": 7945726,
+   "BONK": 51977810,
+   "BTRST": 4521154,
+   "CAKE": 1140350,
+   "CELR": 1233181,
+   "CHZ": 11846255,
+   "COMP": 32117695,
+   "COTI": 10997031,
+   "CRV": 40562458,
+   "CTSI": 12265794,
+   "DASH": 19101835,
+   "DIA": 4437353,
+   "DOGE": 176463574,
+   "DOOD": 486512,
+   "DOT": 57598189,
+   "EGLD": 2824305,
+   "EIGEN": 5252617,
+   "ENA": 12080990,
+   "ENS": 12535693,
+   "ETC": 41999457,
+   "FARTCOIN": 17133884,
+   "FET": 57460727,
+   "FIL": 37281761,
+   "FLOKI": 2727307,
+   "FLOW": 3558869,
+   "FORT": 5782057,
    "FORTH": 10407724,
-   "G": 717007,
-   "GIGA": 6225533,
-   "GLM": 2233800,
-   "GRT": 46496340,
-   "GTC": 4633200,
-   "HBAR": 78881270,
-   "HYPE": 13271948,
-   "ICP": 53280985,
-   "ILV": 3699915,
-   "IMX": 17288031,
-   "INJ": 30521420,
-   "JTO": 18412405,
-   "KAITO": 6175651,
-   "KAVA": 2984013,
-   "KNC": 15286196,
-   "KSM": 2874797,
-   "LAYER": 315183,
-   "LDO": 12979950,
-   "LINK": 146062142,
-   "LPT": 8896753,
-   "LTC": 202883991,
-   "MAGIC": 5037231,
-   "MANA": 42134345,
-   "MASK": 5806678,
-   "ME": 1358417,
-   "METIS": 3878273,
-   "MOODENG": 10632048,
+   "G": 717057,
+   "GIGA": 6225644,
+   "GLM": 2233826,
+   "GRT": 46496728,
+   "GTC": 4633231,
+   "HBAR": 78891446,
+   "HYPE": 13283393,
+   "ICP": 53283961,
+   "ILV": 3700021,
+   "IMX": 17288170,
+   "INJ": 30523102,
+   "JTO": 18413041,
+   "KAITO": 6175739,
+   "KAVA": 2984279,
+   "KNC": 15286269,
+   "KSM": 2874820,
+   "LAYER": 315203,
+   "LDO": 12980492,
+   "LINK": 146071229,
+   "LPT": 8896775,
+   "LTC": 202887321,
+   "MAGIC": 5037269,
+   "MANA": 42134436,
+   "MASK": 5806729,
+   "ME": 1358444,
+   "METIS": 3878350,
+   "MOODENG": 10632110,
    "NEAR": 37700303,
-   "NMR": 15101946,
-   "OCEAN": 4270641,
-   "OGN": 9937661,
-   "ONDO": 70572151,
-   "OP": 18890707,
-   "ORCA": 10201566,
-   "PAXG": 3545684,
-   "PENGU": 23983699,
-   "PEPE": 21076950,
-   "PNUT": 5793844,
-   "POL": 5914560,
-   "POPCAT": 9012510,
-   "PUMP": 14956253,
-   "QNT": 27622171,
-   "RAD": 4378786,
-   "RARE": 5751148,
-   "RENDER": 16685543,
-   "REQ": 11624035,
-   "RLC": 9711065,
-   "ROSE": 7547192,
-   "S": 3580890,
-   "SAND": 13223955,
-   "SEI": 26605319,
-   "SHIB": 144635730,
-   "SKL": 20294533,
-   "SKY": 3726048,
-   "SNX": 20850746,
-   "SPX": 3273821,
-   "SUI": 85350789,
-   "SUSHI": 20691615,
-   "T": 1389658,
-   "TIA": 25895506,
-   "TOSHI": 18938267,
-   "TRAC": 7944232,
-   "TROLL": 1819376,
-   "TRUMP": 11695906,
-   "TURBO": 6757764,
-   "UNI": 81265294,
-   "USD1": 924206,
-   "USELESS": 7125107,
-   "VET": 11509882,
-   "VIRTUAL": 714543,
-   "VOXEL": 4140433,
-   "VTHO": 4479564,
-   "WIF": 8232857,
-   "WLD": 7112069,
-   "WLFI": 8309733,
-   "XLM": 171173820,
-   "XRP": 260706363,
-   "XTZ": 35097717,
-   "YFI": 29268199,
-   "ZEC": 75183897,
-   "ZEN": 7018407,
-   "ZRX": 29331554
+   "NMR": 15102290,
+   "OCEAN": 4270685,
+   "OGN": 9937672,
+   "ONDO": 70575523,
+   "OP": 18891378,
+   "ORCA": 10201652,
+   "PAXG": 3546302,
+   "PENGU": 23985675,
+   "PEPE": 21078604,
+   "PNUT": 5793866,
+   "POL": 5914886,
+   "POPCAT": 9012783,
+   "PUMP": 14958046,
+   "QNT": 27624599,
+   "RAD": 4378802,
+   "RARE": 5751864,
+   "RENDER": 16689021,
+   "REQ": 11624038,
+   "RLC": 9711395,
+   "ROSE": 7547298,
+   "S": 3581819,
+   "SAND": 13224043,
+   "SEI": 26606257,
+   "SHIB": 144636267,
+   "SKL": 20294555,
+   "SKY": 3726668,
+   "SNX": 20850790,
+   "SPX": 3274038,
+   "SUI": 85358736,
+   "SUSHI": 20691758,
+   "T": 1389670,
+   "TIA": 25897055,
+   "TOSHI": 18938910,
+   "TRAC": 7944597,
+   "TROLL": 1819570,
+   "TRUMP": 11697909,
+   "TURBO": 6757847,
+   "UNI": 81274151,
+   "USD1": 924220,
+   "USELESS": 7125919,
+   "VET": 11510431,
+   "VIRTUAL": 714729,
+   "VOXEL": 4140442,
+   "VTHO": 4480875,
+   "WIF": 8233313,
+   "WLD": 7112775,
+   "WLFI": 8310675,
+   "XLM": 171178606,
+   "XRP": 260749486,
+   "XTZ": 35097931,
+   "YFI": 29268278,
+   "ZEC": 75214281,
+   "ZEN": 7018663,
+   "ZRX": 29331696
   },
   "recordStart": {
    "BTC": 1794269437000,
@@ -10524,64 +10524,64 @@
   "pairsDay": "2026-12-04",
   "cursors": {
    "BTC": {
-    "since": "1796419610000000000",
-    "lastId": 119835859
+    "since": "1796421236000000000",
+    "lastId": 119845838
    },
    "ETH": {
-    "since": "1796424670000000000",
-    "lastId": 70439915
+    "since": "1796426125000000000",
+    "lastId": 70449875
    },
    "SOL": {
-    "since": "1796425614000000000",
-    "lastId": 36474903
+    "since": "1796427489000000000",
+    "lastId": 36484809
    },
    "USDC": {
-    "since": "1796425705000000000",
-    "lastId": 24817066
+    "since": "1796427500000000000",
+    "lastId": 24823943
    },
    "USDT": {
-    "since": "1796425715000000000",
-    "lastId": 86331077
+    "since": "1796427508000000000",
+    "lastId": 86334342
    },
    "0G": {
-    "since": "1796425720000000000",
-    "lastId": 593633
+    "since": "1796427513000000000",
+    "lastId": 593661
    },
    "1INCH": {
-    "since": "1796425722000000000",
-    "lastId": 375727
+    "since": "1796427514000000000",
+    "lastId": 375739
    },
    "A": {
-    "since": "1796425723000000000",
-    "lastId": 152228
+    "since": "1796427515000000000",
+    "lastId": 152302
    },
    "AAVE": {
-    "since": "1796425724000000000",
-    "lastId": 5777564
+    "since": "1796427516000000000",
+    "lastId": 5779193
    },
    "ACH": {
-    "since": "1796425727000000000",
-    "lastId": 864425
+    "since": "1796427518000000000",
+    "lastId": 864491
    },
    "ADA": {
-    "since": "1796425728000000000",
-    "lastId": 22253023
+    "since": "1796427519000000000",
+    "lastId": 22255267
    },
    "ADX": {
-    "since": "1796425734000000000",
-    "lastId": 122711
+    "since": "1796427522000000000",
+    "lastId": 122713
    },
    "AIXBT": {
-    "since": "1796425735000000000",
-    "lastId": 135421
+    "since": "1796427524000000000",
+    "lastId": 135426
    },
    "ALGO": {
-    "since": "1796425736000000000",
-    "lastId": 7738238
+    "since": "1796427525000000000",
+    "lastId": 7739833
    },
    "ALICE": {
-    "since": "1796425738000000000",
-    "lastId": 100823
+    "since": "1796427527000000000",
+    "lastId": 100824
    }
   }
  },
