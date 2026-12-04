@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T18:07:54.059Z",
- "run": "47394259602",
+ "at": "2026-12-04T18:37:54.787Z",
+ "run": "47399623079",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 255,
+   "ms": 254,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 34212,
+   "ms": 30940,
    "bases": 15,
-   "bars": 4798
+   "bars": 4520
   },
   "coinbase": {
    "ok": true,
-   "ms": 54016,
+   "ms": 54423,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 25908,
+   "bars": 26861,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 82444,
+   "ms": 70185,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 5869,
+   "tradesWritten": 5390,
    "symbolsBehind": 0
   }
  },
- "calls": 875,
+ "calls": 872,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -79,19 +79,19 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/CAKE-USD/trades",
+   "path": "/products/COTI-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ETH-USD/trades",
+   "path": "/products/GIGA-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/LPT-USD/trades",
+   "path": "/products/KNC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
@@ -103,13 +103,13 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/SOL-USD/trades",
+   "path": "/products/SKY-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/VOXEL-USD/trades",
+   "path": "/products/USDT-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
@@ -120,5 +120,5 @@
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 82447
+ "ms": 70189
 }
