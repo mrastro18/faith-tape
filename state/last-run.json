@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T15:07:53.844Z",
- "run": "47361223191",
+ "at": "2026-12-04T15:37:54.168Z",
+ "run": "47366788600",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 304,
+   "ms": 141,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 32038,
+   "ms": 32029,
    "bases": 15,
-   "bars": 4760
+   "bars": 4952
   },
   "coinbase": {
    "ok": true,
-   "ms": 50155,
+   "ms": 49970,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 24057,
+   "bars": 24391,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 75044,
+   "ms": 70315,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 6396,
+   "tradesWritten": 4528,
    "symbolsBehind": 0
   }
  },
- "calls": 869,
+ "calls": 862,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -85,16 +85,16 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/HYPE-USD/trades",
+   "path": "/products/SOL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/TIA-USD/trades",
+   "path": "/products/ZEC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 75047
+ "ms": 70318
 }
