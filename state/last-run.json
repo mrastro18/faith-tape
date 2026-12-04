@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T12:37:59.364Z",
- "run": "47335892611",
+ "at": "2026-12-04T13:08:01.894Z",
+ "run": "47340608809",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 402,
+   "ms": 380,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 26553,
+   "ms": 26577,
    "bases": 15,
-   "bars": 4304
+   "bars": 3997
   },
   "coinbase": {
    "ok": true,
-   "ms": 40520,
+   "ms": 38436,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 20146,
+   "bars": 17228,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56124,
+   "ms": 56664,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 3734,
+   "tradesWritten": 3045,
    "symbolsBehind": 0
   }
  },
- "calls": 776,
+ "calls": 757,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ENA-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TRAC-USD/trades",
+   "path": "/products/SKL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 56127
+ "ms": 56668
 }
