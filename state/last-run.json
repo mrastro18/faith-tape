@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T02:37:48.623Z",
- "run": "47252964239",
+ "at": "2026-12-04T03:07:52.369Z",
+ "run": "47256732662",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 190,
+   "ms": 174,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,34 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 27607,
+   "ms": 27601,
    "bases": 15,
-   "bars": 4080
+   "bars": 3647
   },
   "coinbase": {
    "ok": true,
-   "ms": 32303,
+   "ms": 30084,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 18555,
+   "bars": 18866,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 83237,
+   "ms": 80913,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 1744,
+   "tradesWritten": 1778,
    "symbolsBehind": 0
   }
  },
- "calls": 759,
+ "calls": 756,
  "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SHIB-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/ZEC-USD/trades",
@@ -72,5 +60,5 @@
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 83240
+ "ms": 80916
 }
