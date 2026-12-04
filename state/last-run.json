@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04T14:07:48.865Z",
- "run": "47350532275",
+ "at": "2026-12-04T14:37:56.976Z",
+ "run": "47355832032",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 285,
+   "ms": 261,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,34 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 25413,
+   "ms": 30955,
    "bases": 15,
-   "bars": 4041
+   "bars": 4691
   },
   "coinbase": {
    "ok": true,
-   "ms": 40563,
+   "ms": 39172,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 19537,
+   "bars": 20502,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 83045,
+   "ms": 73959,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 2887,
+   "tradesWritten": 3750,
    "symbolsBehind": 0
   }
  },
- "calls": 799,
+ "calls": 810,
  "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/ETH-USD/trades",
@@ -73,22 +61,16 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ME-USD/trades",
+   "path": "/products/SOL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/TOSHI-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEC-USD/trades",
+   "path": "/products/USELESS-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 83048
+ "ms": 73961
 }
