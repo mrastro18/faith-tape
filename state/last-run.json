@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04T03:37:58.921Z",
- "run": "47260516623",
+ "at": "2026-12-04T04:07:52.166Z",
+ "run": "47264145442",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 306,
+   "ms": 234,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -23,35 +23,35 @@
    },
    "funding": "skipped"
   },
-  "kraken": {
-   "ok": true,
-   "ms": 26560,
-   "bases": 15,
-   "bars": 4017
-  },
   "coinbase": {
    "ok": true,
-   "ms": 34029,
+   "ms": 25439,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 17570,
+   "bars": 15709,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
+  "kraken": {
+   "ok": true,
+   "ms": 26505,
+   "bases": 15,
+   "bars": 3948
+  },
   "binanceus": {
    "ok": true,
-   "ms": 69400,
+   "ms": 79826,
    "pairs": 260,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 1375,
+   "tradesWritten": 1405,
    "symbolsBehind": 0
   }
  },
- "calls": 742,
+ "calls": 726,
  "http": [],
- "ms": 69403
+ "ms": 79828
 }
