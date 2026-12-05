@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T01:07:56.972Z",
- "run": "47459183917",
+ "at": "2026-12-05T01:37:52.795Z",
+ "run": "47462478359",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 164,
+   "ms": 351,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,70 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 33124,
+   "ms": 32046,
    "bases": 15,
-   "bars": 4325
+   "bars": 4509
   },
   "coinbase": {
    "ok": true,
-   "ms": 61386,
+   "ms": 76334,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 32085,
+   "bars": 29446,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 70019,
+   "ms": 88353,
    "pairs": 260,
-   "tracked": 251,
+   "tracked": 250,
    "klineSymbols": 0,
-   "depthRows": 251,
-   "tradesWritten": 8840,
+   "depthRows": 250,
+   "tradesWritten": 5452,
    "symbolsBehind": 0
   }
  },
- "calls": 907,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ETH-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/HYPE-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/NEAR-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TIA-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 70023
+ "calls": 900,
+ "http": [],
+ "ms": 88356
 }
