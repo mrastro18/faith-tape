@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T02:07:56.194Z",
- "run": "47465572363",
+ "at": "2026-12-05T02:38:01.804Z",
+ "run": "47468594779",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 374,
+   "ms": 433,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,45 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 32073,
+   "ms": 29863,
    "bases": 15,
-   "bars": 3958
+   "bars": 3842
   },
   "binanceus": {
    "ok": true,
-   "ms": 57000,
+   "ms": 68479,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 6965,
+   "tradesWritten": 5489,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 66085,
+   "ms": 71438,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 28775,
+   "bars": 23982,
    "candles": 0,
-   "failed": [],
-   "failedCount": 0
+   "failed": [
+    {
+     "base": "HYPE",
+     "status": 500
+    }
+   ],
+   "failedCount": 1
   }
  },
- "calls": 868,
- "http": [],
- "ms": 66190
+ "calls": 857,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/HYPE-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  }
+ ],
+ "ms": 71595
 }
