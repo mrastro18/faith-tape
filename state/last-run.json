@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T03:38:09.521Z",
- "run": "47474239590",
+ "at": "2026-12-05T04:07:55.457Z",
+ "run": "47476890344",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 358,
+   "ms": 363,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,45 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 28762,
+   "ms": 27682,
    "bases": 15,
-   "bars": 3573
+   "bars": 3410
+  },
+  "coinbase": {
+   "ok": true,
+   "ms": 49046,
+   "bases": 135,
+   "historyBases": 63,
+   "historyBehind": 0,
+   "bars": 19698,
+   "candles": 0,
+   "failed": [],
+   "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 57237,
+   "ms": 56702,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 2403,
+   "tradesWritten": 2586,
    "symbolsBehind": 0
-  },
-  "coinbase": {
-   "ok": true,
-   "ms": 74516,
-   "bases": 135,
-   "historyBases": 63,
-   "historyBehind": 0,
-   "bars": 21402,
-   "candles": 0,
-   "failed": [
-    {
-     "base": "DOGE",
-     "status": 500
-    }
-   ],
-   "failedCount": 1
   }
  },
- "calls": 833,
+ "calls": 803,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/DOGE-USD/trades",
-   "status": 500,
-   "body": "{\"message\":\"Internal Server Error\"}"
+   "path": "/products/ROSE-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 74562
+ "ms": 56705
 }
