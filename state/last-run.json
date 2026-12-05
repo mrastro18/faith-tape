@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T09:07:52.808Z",
- "run": "47502556164",
+ "at": "2026-12-05T09:37:54.368Z",
+ "run": "47505167042",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 91,
+   "ms": 361,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -23,35 +23,42 @@
    },
    "funding": "skipped"
   },
+  "kraken": {
+   "ok": true,
+   "ms": 27693,
+   "bases": 15,
+   "bars": 5025
+  },
   "coinbase": {
    "ok": true,
-   "ms": 26290,
+   "ms": 37338,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 12308,
+   "bars": 15759,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
-  "kraken": {
-   "ok": true,
-   "ms": 27600,
-   "bases": 15,
-   "bars": 4441
-  },
   "binanceus": {
    "ok": true,
-   "ms": 78984,
+   "ms": 56438,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1047,
+   "tradesWritten": 1977,
    "symbolsBehind": 0
   }
  },
- "calls": 715,
- "http": [],
- "ms": 78987
+ "calls": 754,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/UNI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 56441
 }
