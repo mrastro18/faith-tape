@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T14:37:51.311Z",
- "run": "47531536295",
+ "at": "2026-12-05T15:07:51.647Z",
+ "run": "47534314168",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 225,
+   "ms": 380,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,70 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 35310,
+   "ms": 30989,
    "bases": 15,
-   "bars": 5349
+   "bars": 4375
   },
   "coinbase": {
    "ok": true,
-   "ms": 48711,
+   "ms": 54845,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 23586,
+   "bars": 20086,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 69233,
+   "ms": 60241,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 5179,
+   "tradesWritten": 4603,
    "symbolsBehind": 0
   }
  },
- "calls": 859,
+ "calls": 830,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ETC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/FET-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/KAVA-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/S-USD/trades",
+   "path": "/products/ETH-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 69236
+ "ms": 60243
 }
