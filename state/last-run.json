@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T14:07:51.329Z",
- "run": "47528684820",
+ "at": "2026-12-05T14:37:51.311Z",
+ "run": "47531536295",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 354,
+   "ms": 225,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,70 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 34266,
+   "ms": 35310,
    "bases": 15,
-   "bars": 5160
+   "bars": 5349
   },
   "coinbase": {
    "ok": true,
-   "ms": 57778,
+   "ms": 48711,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 22907,
+   "bars": 23586,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 61319,
+   "ms": 69233,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 4363,
+   "tradesWritten": 5179,
    "symbolsBehind": 0
   }
  },
- "calls": 851,
- "http": [],
- "ms": 61322
+ "calls": 859,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/FET-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/KAVA-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/S-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 69236
 }
