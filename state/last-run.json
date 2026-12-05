@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T11:07:53.938Z",
- "run": "47512796839",
+ "at": "2026-12-05T11:37:50.065Z",
+ "run": "47515378205",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 94,
+   "ms": 210,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 34206,
+   "ms": 27627,
    "bases": 15,
-   "bars": 5824
+   "bars": 4941
   },
   "coinbase": {
    "ok": true,
-   "ms": 55058,
+   "ms": 36685,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 22573,
+   "bars": 14588,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79207,
+   "ms": 80365,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 4932,
+   "tradesWritten": 2088,
    "symbolsBehind": 0
   }
  },
- "calls": 857,
+ "calls": 787,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -67,10 +67,10 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEN-USD/trades",
+   "path": "/products/SKY-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79210
+ "ms": 80368
 }
