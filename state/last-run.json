@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T21:07:50.561Z",
- "run": "47569306592",
+ "at": "2026-12-05T21:37:51.652Z",
+ "run": "47572201375",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 361,
+   "ms": 268,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,64 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 28762,
+   "ms": 28725,
    "bases": 15,
-   "bars": 4595
+   "bars": 5321
   },
   "coinbase": {
    "ok": true,
-   "ms": 34519,
+   "ms": 37282,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 15641,
+   "bars": 17618,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 59887,
+   "ms": 73333,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1541,
+   "tradesWritten": 2261,
    "symbolsBehind": 0
   }
  },
- "calls": 744,
- "http": [],
- "ms": 59889
+ "calls": 777,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/CRV-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/NEAR-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/XLM-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 73336
 }
