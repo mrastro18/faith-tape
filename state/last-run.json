@@ -1,15 +1,15 @@
 {
- "at": "2026-12-06T04:37:53.493Z",
- "run": "47609089044",
+ "at": "2026-12-06T05:07:51.367Z",
+ "run": "47611472944",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 1,
+   "ms": 0,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 318,
+   "ms": 196,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 19946,
+   "ms": 22100,
    "bases": 15,
-   "bars": 3174
+   "bars": 3201
   },
   "coinbase": {
    "ok": true,
-   "ms": 35045,
+   "ms": 28830,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 11738,
+   "bars": 11690,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 77741,
+   "ms": 81425,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1260,
+   "tradesWritten": 1377,
    "symbolsBehind": 0
   }
  },
- "calls": 706,
- "http": [],
- "ms": 77745
+ "calls": 722,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/CAKE-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ICP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SPX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 81428
 }
