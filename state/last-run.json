@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T14:07:47.412Z",
- "run": "47658907748",
+ "at": "2026-12-06T14:37:52.939Z",
+ "run": "47661909943",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 278,
+   "ms": 263,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 23204,
+   "ms": 22111,
    "bases": 15,
-   "bars": 3639
+   "bars": 3520
   },
   "coinbase": {
    "ok": true,
-   "ms": 43597,
+   "ms": 38223,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 17464,
+   "bars": 16453,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 78857,
+   "ms": 82963,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 2308,
+   "tradesWritten": 1769,
    "symbolsBehind": 0
   }
  },
- "calls": 801,
+ "calls": 773,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -67,40 +67,28 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
+   "path": "/products/COMP-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ETH-USD/trades",
+   "path": "/products/INJ-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/MOODENG-USD/trades",
+   "path": "/products/VET-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/S-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/VOXEL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEC-USD/trades",
+   "path": "/products/ZEN-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 78858
+ "ms": 82966
 }
