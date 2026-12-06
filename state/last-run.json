@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T14:37:52.939Z",
- "run": "47661909943",
+ "at": "2026-12-06T15:07:57.531Z",
+ "run": "47664916245",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 263,
+   "ms": 567,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,70 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 22111,
+   "ms": 21080,
    "bases": 15,
-   "bars": 3520
+   "bars": 3698
   },
   "coinbase": {
    "ok": true,
-   "ms": 38223,
+   "ms": 39603,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 16453,
+   "bars": 16403,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 82963,
+   "ms": 56358,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1769,
+   "tradesWritten": 1445,
    "symbolsBehind": 0
   }
  },
- "calls": 773,
+ "calls": 755,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/COMP-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/INJ-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/VET-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEN-USD/trades",
+   "path": "/products/SNX-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 82966
+ "ms": 56360
 }
