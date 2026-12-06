@@ -1,15 +1,15 @@
 {
- "at": "2026-12-06T01:07:56.862Z",
- "run": "47591382284",
+ "at": "2026-12-06T01:37:51.760Z",
+ "run": "47593984729",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 229,
+   "ms": 160,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 23279,
+   "ms": 22107,
    "bases": 15,
-   "bars": 3703
+   "bars": 3758
   },
   "coinbase": {
    "ok": true,
-   "ms": 32526,
+   "ms": 32183,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 15397,
+   "bars": 16264,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56029,
+   "ms": 68057,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 2183,
+   "tradesWritten": 2230,
    "symbolsBehind": 0
   }
  },
- "calls": 735,
+ "calls": 748,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/COTI-USD/trades",
+   "path": "/products/CTSI-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/JTO-USD/trades",
+   "path": "/products/FORT-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SOL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 56031
+ "ms": 68060
 }
