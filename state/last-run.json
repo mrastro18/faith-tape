@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T07:07:56.555Z",
- "run": "47621238550",
+ "at": "2026-12-06T07:37:54.603Z",
+ "run": "47623744175",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 433,
+   "ms": 78,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17754,
+   "ms": 19906,
    "bases": 15,
-   "bars": 2486
+   "bars": 2930
   },
   "coinbase": {
    "ok": true,
-   "ms": 29005,
+   "ms": 26260,
    "bases": 135,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 11137,
+   "bars": 11565,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56513,
+   "ms": 77573,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 982,
+   "tradesWritten": 995,
    "symbolsBehind": 0
   }
  },
- "calls": 695,
- "http": [],
- "ms": 56516
+ "calls": 707,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/FARTCOIN-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SKY-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 77575
 }
