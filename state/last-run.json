@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T06:07:51.277Z",
- "run": "47761277223",
+ "at": "2026-12-07T06:37:52.857Z",
+ "run": "47765173855",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 249,
+   "ms": 105,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,34 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17721,
+   "ms": 22105,
    "bases": 15,
-   "bars": 2962
+   "bars": 3006
   },
   "coinbase": {
    "ok": true,
-   "ms": 26450,
+   "ms": 30770,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 12238,
+   "bars": 13334,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 90828,
+   "ms": 80271,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 861,
+   "tradesWritten": 1078,
    "symbolsBehind": 0
   }
  },
- "calls": 715,
+ "calls": 736,
  "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/METIS-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/REQ-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/ZEN-USD/trades",
@@ -60,5 +72,5 @@
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 90831
+ "ms": 80275
 }
