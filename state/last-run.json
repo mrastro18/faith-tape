@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T19:37:55.173Z",
- "run": "47901570518",
+ "at": "2026-12-07T20:08:02.462Z",
+ "run": "47907568558",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 221,
+   "ms": 184,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,58 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 19907,
+   "ms": 20998,
    "bases": 15,
-   "bars": 3442
+   "bars": 3466
   },
   "coinbase": {
    "ok": true,
-   "ms": 30002,
+   "ms": 29415,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 12437,
+   "bars": 12749,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 78979,
+   "ms": 79500,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 737,
+   "tradesWritten": 773,
    "symbolsBehind": 0
   }
  },
- "calls": 723,
+ "calls": 727,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/FLOKI-USD/trades",
+   "path": "/products/MOODENG-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/IMX-USD/trades",
+   "path": "/products/VIRTUAL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/PNUT-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/VOXEL-USD/trades",
+   "path": "/products/ZRX-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 78982
+ "ms": 79502
 }
