@@ -1,15 +1,15 @@
 {
- "at": "2026-12-07T14:07:57.340Z",
- "run": "47838047783",
+ "at": "2026-12-07T14:37:57.897Z",
+ "run": "47844028302",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 197,
+   "ms": 365,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 24310,
+   "ms": 26593,
    "bases": 15,
-   "bars": 3612
+   "bars": 4123
   },
   "coinbase": {
    "ok": true,
-   "ms": 27899,
+   "ms": 46067,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 12759,
+   "bars": 16236,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 78547,
+   "ms": 59985,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 665,
+   "tradesWritten": 1520,
    "symbolsBehind": 0
   }
  },
- "calls": 732,
+ "calls": 790,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/SAND-USD/trades",
+   "path": "/products/SKL-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 78550
+ "ms": 59988
 }
