@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T13:07:55.103Z",
- "run": "47827040117",
+ "at": "2026-12-07T13:37:54.225Z",
+ "run": "47832506077",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 212,
+   "ms": 180,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 23205,
+   "ms": 23224,
    "bases": 15,
-   "bars": 3797
+   "bars": 3696
   },
   "coinbase": {
    "ok": true,
-   "ms": 29116,
+   "ms": 28903,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 14140,
+   "bars": 12862,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79434,
+   "ms": 68563,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1135,
+   "tradesWritten": 864,
    "symbolsBehind": 0
   }
  },
- "calls": 741,
+ "calls": 731,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ONDO-USD/trades",
+   "path": "/products/CTSI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ROSE-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79437
+ "ms": 68566
 }
