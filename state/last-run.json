@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T01:08:03.503Z",
- "run": "47726859794",
+ "at": "2026-12-07T01:37:58.287Z",
+ "run": "47730177705",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 421,
+   "ms": 95,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 22175,
+   "ms": 18811,
    "bases": 15,
-   "bars": 2955
+   "bars": 2449
   },
   "coinbase": {
    "ok": true,
-   "ms": 40060,
+   "ms": 30007,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 16550,
+   "bars": 15116,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56705,
+   "ms": 78076,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1331,
+   "tradesWritten": 978,
    "symbolsBehind": 0
   }
  },
- "calls": 761,
- "http": [],
- "ms": 56708
+ "calls": 742,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/OGN-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 78078
 }
