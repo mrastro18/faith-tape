@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T03:07:52.364Z",
- "run": "47740123864",
+ "at": "2026-12-07T03:37:54.148Z",
+ "run": "47743604669",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 279,
+   "ms": 314,
    "markets": 143,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,34 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 20998,
+   "ms": 17730,
    "bases": 15,
-   "bars": 2742
+   "bars": 2247
   },
   "coinbase": {
    "ok": true,
-   "ms": 30633,
+   "ms": 27028,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 14381,
+   "bars": 12870,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79611,
+   "ms": 73798,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1519,
+   "tradesWritten": 1154,
    "symbolsBehind": 0
   }
  },
- "calls": 741,
+ "calls": 717,
  "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/GLM-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/WLFI-USD/trades",
@@ -66,5 +60,5 @@
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79614
+ "ms": 73801
 }
