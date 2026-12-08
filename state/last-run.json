@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T08:07:52.829Z",
- "run": "48016550513",
+ "at": "2026-12-08T08:37:51.764Z",
+ "run": "48021278495",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 242,
+   "ms": 184,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17701,
+   "ms": 18806,
    "bases": 15,
-   "bars": 2232
+   "bars": 2540
   },
   "coinbase": {
    "ok": true,
-   "ms": 22439,
+   "ms": 26251,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 10895,
+   "bars": 11650,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 83194,
+   "ms": 85317,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 422,
+   "tradesWritten": 658,
    "symbolsBehind": 0
   }
  },
- "calls": 691,
- "http": [],
- "ms": 83197
+ "calls": 707,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/LDO-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/RENDER-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 85319
 }
