@@ -1,10 +1,15 @@
 {
- "at": "2026-12-08T00:07:50.927Z",
- "run": "47950766560",
+ "at": "2026-12-08T00:38:08.552Z",
+ "run": "47955335257",
  "tasks": {
+  "daily": {
+   "ok": true,
+   "ms": 0,
+   "skipped": true
+  },
   "kalshi": {
    "ok": true,
-   "ms": 676,
+   "ms": 374,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -16,55 +21,37 @@
     "Energy": 6,
     "Indices": 5
    },
-   "funding": 1383531
-  },
-  "daily": {
-   "ok": true,
-   "ms": 4268,
-   "items": 14
+   "funding": "skipped"
   },
   "kraken": {
    "ok": true,
-   "ms": 23238,
+   "ms": 19986,
    "bases": 15,
-   "bars": 2713
+   "bars": 2675
   },
   "coinbase": {
    "ok": true,
-   "ms": 29178,
+   "ms": 30963,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 11828,
+   "bars": 12373,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 113475,
+   "ms": 56544,
    "pairs": 260,
    "tracked": 250,
-   "klineSymbols": 260,
+   "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 853,
+   "tradesWritten": 1111,
    "symbolsBehind": 0
   }
  },
- "calls": 999,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/LDO-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SKY-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 113477
+ "calls": 719,
+ "http": [],
+ "ms": 56547
 }
