@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T02:07:55.290Z",
- "run": "47968176367",
+ "at": "2026-12-08T02:37:53.754Z",
+ "run": "47972264941",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 359,
+   "ms": 304,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18837,
+   "ms": 17709,
    "bases": 15,
-   "bars": 2617
+   "bars": 2601
   },
   "coinbase": {
    "ok": true,
-   "ms": 23997,
+   "ms": 27965,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 11624,
+   "bars": 13061,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 72903,
+   "ms": 78888,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 903,
+   "tradesWritten": 920,
    "symbolsBehind": 0
   }
  },
- "calls": 697,
- "http": [],
- "ms": 72905
+ "calls": 719,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/FLOKI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SOL-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 78891
 }
