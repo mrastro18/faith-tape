@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T16:37:56.718Z",
- "run": "48108140195",
+ "at": "2026-12-08T17:08:05.542Z",
+ "run": "48114325750",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 235,
+   "ms": 286,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,52 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 21034,
+   "ms": 23262,
    "bases": 15,
-   "bars": 3405
+   "bars": 3435
   },
   "coinbase": {
    "ok": true,
-   "ms": 31862,
+   "ms": 39260,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 14583,
+   "bars": 14064,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 68327,
+   "ms": 80699,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1039,
+   "tradesWritten": 904,
    "symbolsBehind": 0
   }
  },
- "calls": 744,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ETC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/KAITO-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SKY-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 68331
+ "calls": 730,
+ "http": [],
+ "ms": 80702
 }
