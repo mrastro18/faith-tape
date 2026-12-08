@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T22:08:01.175Z",
- "run": "48172786466",
+ "at": "2026-12-08T22:37:57.611Z",
+ "run": "48178278359",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 246,
+   "ms": 180,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 16609,
+   "ms": 16611,
    "bases": 15,
-   "bars": 2652
+   "bars": 2393
   },
   "coinbase": {
    "ok": true,
-   "ms": 22074,
+   "ms": 22696,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 9785,
+   "bars": 9135,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 80020,
+   "ms": 68269,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 629,
+   "tradesWritten": 635,
    "symbolsBehind": 0
   }
  },
- "calls": 687,
- "http": [],
- "ms": 80023
+ "calls": 685,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZRX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 68272
 }
