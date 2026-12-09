@@ -1,6 +1,6 @@
 {
- "at": "2026-12-09T19:08:03.131Z",
- "run": "48382005146",
+ "at": "2026-12-09T19:38:02.793Z",
+ "run": "48388001058",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 227,
+   "ms": 228,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,82 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 27608,
+   "ms": 27606,
    "bases": 15,
-   "bars": 4007
+   "bars": 4429
   },
   "coinbase": {
    "ok": true,
-   "ms": 36442,
+   "ms": 48484,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 17347,
+   "bars": 21068,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 81495,
+   "ms": 79612,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 2315,
+   "tradesWritten": 3191,
    "symbolsBehind": 0
   }
  },
- "calls": 795,
- "http": [],
- "ms": 81498
+ "calls": 843,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/CRV-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/HYPE-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/PUMP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 79616
 }
