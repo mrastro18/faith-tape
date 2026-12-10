@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T12:38:02.100Z",
- "run": "48547432751",
+ "at": "2026-12-10T13:08:00.286Z",
+ "run": "48552722232",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 357,
+   "ms": 306,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,46 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17761,
+   "ms": 18809,
    "bases": 15,
-   "bars": 2539
+   "bars": 2698
   },
   "coinbase": {
    "ok": true,
-   "ms": 28926,
+   "ms": 30225,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 10739,
+   "bars": 12076,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 60103,
+   "ms": 81253,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 558,
+   "tradesWritten": 598,
    "symbolsBehind": 0
   }
  },
- "calls": 692,
- "http": [],
- "ms": 60105
+ "calls": 722,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/HBAR-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/USDT-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 81256
 }
