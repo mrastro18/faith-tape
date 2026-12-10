@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T16:38:05.509Z",
- "run": "48594958604",
+ "at": "2026-12-10T17:08:01.871Z",
+ "run": "48600914831",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 204,
+   "ms": 272,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,58 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 19935,
+   "ms": 21020,
    "bases": 15,
-   "bars": 3149
+   "bars": 2988
   },
   "coinbase": {
    "ok": true,
-   "ms": 32191,
+   "ms": 32785,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 14501,
+   "bars": 14114,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 71153,
+   "ms": 72399,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 709,
+   "tradesWritten": 1007,
    "symbolsBehind": 0
   }
  },
  "calls": 739,
- "http": [],
- "ms": 71155
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/EGLD-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/IMX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SAND-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/WLFI-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 72402
 }
