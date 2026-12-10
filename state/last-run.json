@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T12:07:55.542Z",
- "run": "48542230953",
+ "at": "2026-12-10T12:38:02.100Z",
+ "run": "48547432751",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 248,
+   "ms": 357,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17700,
+   "ms": 17761,
    "bases": 15,
-   "bars": 2716
+   "bars": 2539
   },
   "coinbase": {
    "ok": true,
-   "ms": 23883,
+   "ms": 28926,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 10978,
+   "bars": 10739,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79445,
+   "ms": 60103,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 596,
+   "tradesWritten": 558,
    "symbolsBehind": 0
   }
  },
- "calls": 694,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TOSHI-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 79448
+ "calls": 692,
+ "http": [],
+ "ms": 60105
 }
