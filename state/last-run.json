@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T04:37:55.041Z",
- "run": "48473291149",
+ "at": "2026-12-10T05:08:01.008Z",
+ "run": "48477046526",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 108,
+   "ms": 161,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18809,
+   "ms": 16611,
    "bases": 15,
-   "bars": 1889
+   "bars": 1613
   },
   "coinbase": {
    "ok": true,
-   "ms": 26066,
+   "ms": 22865,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 11980,
+   "bars": 11297,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 68394,
+   "ms": 67821,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 867,
+   "tradesWritten": 467,
    "symbolsBehind": 0
   }
  },
- "calls": 710,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEN-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 68397
+ "calls": 690,
+ "http": [],
+ "ms": 67824
 }
