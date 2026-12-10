@@ -1,15 +1,15 @@
 {
- "at": "2026-12-10T00:38:03.661Z",
- "run": "48441302542",
+ "at": "2026-12-10T01:07:54.407Z",
+ "run": "48445664031",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 236,
+   "ms": 210,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 16617,
+   "ms": 17719,
    "bases": 15,
-   "bars": 2096
+   "bars": 1965
   },
   "coinbase": {
    "ok": true,
-   "ms": 25269,
+   "ms": 24476,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 12193,
+   "bars": 12633,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 86091,
+   "ms": 69427,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1197,
+   "tradesWritten": 665,
    "symbolsBehind": 0
   }
  },
- "calls": 704,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ZEC-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 86094
+ "calls": 701,
+ "http": [],
+ "ms": 69429
 }
