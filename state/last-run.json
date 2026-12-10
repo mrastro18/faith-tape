@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T03:07:54.533Z",
- "run": "48461836467",
+ "at": "2026-12-10T03:38:55.686Z",
+ "run": "48465724235",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 281,
+   "ms": 290,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18831,
+   "ms": 16633,
    "bases": 15,
-   "bars": 1816
+   "bars": 1860
   },
   "coinbase": {
    "ok": true,
-   "ms": 26955,
+   "ms": 27986,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 11693,
+   "bars": 12449,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 71233,
+   "ms": 71254,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 585,
+   "tradesWritten": 869,
    "symbolsBehind": 0
   }
  },
- "calls": 708,
+ "calls": 706,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/LAYER-USD/trades",
+   "path": "/products/GTC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/RARE-USD/trades",
+   "path": "/products/OP-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 71236
+ "ms": 71256
 }
