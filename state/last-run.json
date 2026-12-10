@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T11:08:01.778Z",
- "run": "48532069156",
+ "at": "2026-12-10T11:38:10.406Z",
+ "run": "48537182144",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 430,
+   "ms": 211,
    "markets": 145,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17746,
+   "ms": 18887,
    "bases": 15,
-   "bars": 2394
+   "bars": 2922
   },
   "coinbase": {
    "ok": true,
-   "ms": 28671,
+   "ms": 29752,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 10479,
+   "bars": 11553,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 78979,
+   "ms": 56027,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 560,
+   "tradesWritten": 703,
    "symbolsBehind": 0
   }
  },
- "calls": 689,
- "http": [],
- "ms": 78982
+ "calls": 715,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SOL-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 56030
 }
