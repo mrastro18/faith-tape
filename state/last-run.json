@@ -1,10 +1,15 @@
 {
- "at": "2026-12-11T00:07:57.855Z",
- "run": "48678663503",
+ "at": "2026-12-11T00:37:56.714Z",
+ "run": "48683137079",
  "tasks": {
+  "daily": {
+   "ok": true,
+   "ms": 1,
+   "skipped": true
+  },
   "kalshi": {
    "ok": true,
-   "ms": 692,
+   "ms": 297,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -16,42 +21,56 @@
     "Energy": 6,
     "Indices": 5
    },
-   "funding": 1446849
-  },
-  "daily": {
-   "ok": true,
-   "ms": 4440,
-   "items": 14
+   "funding": "skipped"
   },
   "kraken": {
    "ok": true,
-   "ms": 18863,
+   "ms": 17705,
    "bases": 15,
-   "bars": 2397
+   "bars": 2376
   },
   "coinbase": {
    "ok": true,
-   "ms": 23939,
+   "ms": 27546,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 11992,
+   "bars": 11662,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 109258,
+   "ms": 80518,
    "pairs": 260,
    "tracked": 250,
-   "klineSymbols": 260,
+   "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 1016,
+   "tradesWritten": 1052,
    "symbolsBehind": 0
   }
  },
- "calls": 973,
- "http": [],
- "ms": 109260
+ "calls": 705,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/IMX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SHIB-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/VET-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 80521
 }
