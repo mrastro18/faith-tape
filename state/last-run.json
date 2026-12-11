@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T21:08:02.027Z",
- "run": "48875840000",
+ "at": "2026-12-11T21:37:59.615Z",
+ "run": "48880999940",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 191,
+   "ms": 400,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18837,
+   "ms": 17777,
    "bases": 15,
-   "bars": 2763
+   "bars": 2500
   },
   "coinbase": {
    "ok": true,
-   "ms": 27827,
+   "ms": 26622,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 13120,
+   "bars": 11076,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 72855,
+   "ms": 59872,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 930,
+   "tradesWritten": 625,
    "symbolsBehind": 0
   }
  },
- "calls": 703,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/VET-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 72857
+ "calls": 691,
+ "http": [],
+ "ms": 59874
 }
