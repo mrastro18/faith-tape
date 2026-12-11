@@ -1,15 +1,15 @@
 {
- "at": "2026-12-11T17:37:56.717Z",
- "run": "48838243279",
+ "at": "2026-12-11T18:08:01.178Z",
+ "run": "48843734954",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 318,
+   "ms": 300,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,52 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 22134,
+   "ms": 21055,
    "bases": 15,
-   "bars": 3305
+   "bars": 3426
   },
   "coinbase": {
    "ok": true,
-   "ms": 30246,
+   "ms": 35304,
    "bases": 135,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 13924,
+   "bars": 14120,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 72317,
+   "ms": 80870,
    "pairs": 260,
    "tracked": 250,
    "klineSymbols": 0,
    "depthRows": 250,
-   "tradesWritten": 953,
+   "tradesWritten": 875,
    "symbolsBehind": 0
   }
  },
- "calls": 727,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/MANA-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SOL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/YFI-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 72319
+ "calls": 717,
+ "http": [],
+ "ms": 80873
 }
