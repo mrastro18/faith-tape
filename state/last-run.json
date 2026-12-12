@@ -1,6 +1,6 @@
 {
- "at": "2026-12-12T15:08:04.590Z",
- "run": "48989423232",
+ "at": "2026-12-12T15:38:18.576Z",
+ "run": "48992486921",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 244,
+   "ms": 357,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17762,
+   "ms": 17860,
    "bases": 15,
-   "bars": 2502
+   "bars": 2470
   },
   "coinbase": {
    "ok": true,
-   "ms": 28620,
+   "ms": 30515,
    "bases": 136,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 9544,
+   "bars": 10344,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 56483,
+   "ms": 57959,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 439,
+   "tradesWritten": 630,
    "symbolsBehind": 0
   }
  },
- "calls": 697,
- "http": [],
- "ms": 56485
+ "calls": 711,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/RAD-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 57963
 }
