@@ -1,15 +1,15 @@
 {
- "at": "2026-12-12T05:07:59.840Z",
- "run": "48934439989",
+ "at": "2026-12-12T05:38:00.549Z",
+ "run": "48937155705",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 342,
+   "ms": 262,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17763,
+   "ms": 17700,
    "bases": 15,
-   "bars": 1595
+   "bars": 1540
   },
   "coinbase": {
    "ok": true,
-   "ms": 28231,
+   "ms": 22612,
    "bases": 136,
    "historyBases": 64,
    "historyBehind": 0,
-   "bars": 9621,
+   "bars": 9361,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 60141,
+   "ms": 81460,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 485,
+   "tradesWritten": 409,
    "symbolsBehind": 0
   }
  },
- "calls": 692,
- "http": [],
- "ms": 60144
+ "calls": 688,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/VTHO-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 81463
 }
