@@ -1,15 +1,15 @@
 {
- "at": "2026-12-13T14:07:56.767Z",
- "run": "49119375878",
+ "at": "2026-12-13T14:38:00.145Z",
+ "run": "49122518265",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 209,
+   "ms": 378,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17704,
+   "ms": 17775,
    "bases": 15,
-   "bars": 2285
+   "bars": 2310
   },
   "coinbase": {
    "ok": true,
-   "ms": 24705,
+   "ms": 28567,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 7883,
+   "bars": 8326,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 80106,
+   "ms": 60359,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 405,
+   "tradesWritten": 707,
    "symbolsBehind": 0
   }
  },
- "calls": 698,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/REQ-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TRUMP-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 80110
+ "calls": 697,
+ "http": [],
+ "ms": 60361
 }
