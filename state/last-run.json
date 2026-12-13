@@ -1,15 +1,10 @@
 {
- "at": "2026-12-12T23:37:55.238Z",
- "run": "49041118473",
+ "at": "2026-12-13T00:07:59.519Z",
+ "run": "49043858206",
  "tasks": {
-  "daily": {
-   "ok": true,
-   "ms": 0,
-   "skipped": true
-  },
   "kalshi": {
    "ok": true,
-   "ms": 323,
+   "ms": 609,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -21,44 +16,42 @@
     "Energy": 6,
     "Indices": 5
    },
-   "funding": "skipped"
+   "funding": 1488232
+  },
+  "daily": {
+   "ok": true,
+   "ms": 2477,
+   "items": 14
   },
   "kraken": {
    "ok": true,
-   "ms": 19975,
+   "ms": 18805,
    "bases": 15,
-   "bars": 2307
+   "bars": 1929
   },
   "coinbase": {
    "ok": true,
-   "ms": 29735,
+   "ms": 21115,
    "bases": 136,
-   "historyBases": 64,
+   "historyBases": 63,
    "historyBehind": 0,
-   "bars": 11294,
+   "bars": 9282,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 60617,
+   "ms": 121070,
    "pairs": 262,
    "tracked": 252,
-   "klineSymbols": 0,
+   "klineSymbols": 262,
    "depthRows": 252,
-   "tradesWritten": 925,
+   "tradesWritten": 501,
    "symbolsBehind": 0
   }
  },
- "calls": 712,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/USD1-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 60618
+ "calls": 964,
+ "http": [],
+ "ms": 121073
 }
