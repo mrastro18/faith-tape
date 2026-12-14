@@ -1,15 +1,15 @@
 {
- "at": "2026-12-14T12:07:57.494Z",
- "run": "49282422099",
+ "at": "2026-12-14T12:38:00.857Z",
+ "run": "49287801863",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 260,
+   "ms": 205,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,40 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18832,
+   "ms": 17715,
    "bases": 15,
-   "bars": 2482
+   "bars": 2319
   },
   "coinbase": {
    "ok": true,
-   "ms": 22656,
+   "ms": 22732,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 10290,
+   "bars": 9926,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 72159,
+   "ms": 68305,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 514,
+   "tradesWritten": 335,
    "symbolsBehind": 0
   }
  },
- "calls": 695,
- "http": [],
- "ms": 72161
+ "calls": 689,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SNX-USD/trades",
+   "status": 429,
+   "body": "{\"message\":\"Public rate limit exceeded\"}"
+  }
+ ],
+ "ms": 68308
 }
