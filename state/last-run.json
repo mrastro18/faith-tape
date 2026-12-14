@@ -1,6 +1,6 @@
 {
- "at": "2026-12-14T23:08:04.183Z",
- "run": "49415941997",
+ "at": "2026-12-14T23:37:56.815Z",
+ "run": "49421111673",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 250,
+   "ms": 267,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,70 +25,52 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 29808,
+   "ms": 23197,
    "bases": 15,
-   "bars": 4448
+   "bars": 3275
   },
   "coinbase": {
    "ok": true,
-   "ms": 39750,
+   "ms": 28164,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 17695,
+   "bars": 13419,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 79848,
+   "ms": 87541,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 2770,
+   "tradesWritten": 992,
    "symbolsBehind": 0
   }
  },
- "calls": 793,
+ "calls": 722,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
+   "path": "/products/MOODENG-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/BTC-USD/trades",
+   "path": "/products/SEI-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/ETH-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/LINK-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/SOL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/WIF-USD/trades",
+   "path": "/products/ZEC-USD/trades",
    "status": 429,
    "body": "{\"message\":\"Public rate limit exceeded\"}"
   }
  ],
- "ms": 79851
+ "ms": 87544
 }
