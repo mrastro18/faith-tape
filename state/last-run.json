@@ -1,15 +1,15 @@
 {
- "at": "2026-12-15T17:08:04.441Z",
- "run": "49598153250",
+ "at": "2026-12-15T17:38:16.229Z",
+ "run": "49604599920",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 207,
+   "ms": 368,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,46 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18805,
+   "ms": 20012,
    "bases": 15,
-   "bars": 3108
+   "bars": 3582
   },
   "coinbase": {
    "ok": true,
-   "ms": 27100,
+   "ms": 29413,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 13663,
+   "bars": 13369,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 78793,
+   "ms": 57339,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 898,
+   "tradesWritten": 582,
    "symbolsBehind": 0
   }
  },
- "calls": 718,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/RENDER-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/VOXEL-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 78795
+ "calls": 710,
+ "http": [],
+ "ms": 57342
 }
