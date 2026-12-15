@@ -1,6 +1,6 @@
 {
- "at": "2026-12-15T02:37:55.858Z",
- "run": "49448228236",
+ "at": "2026-12-15T03:07:57.579Z",
+ "run": "49452372216",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 256,
+   "ms": 182,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,33 +25,75 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18855,
+   "ms": 18809,
    "bases": 15,
-   "bars": 2309
+   "bars": 2369
   },
   "binanceus": {
    "ok": true,
-   "ms": 72700,
+   "ms": 80380,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 700,
+   "tradesWritten": 720,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 135209,
+   "ms": 321533,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 17788,
+   "bars": 8301,
    "candles": 0,
-   "failed": [],
-   "failedCount": 0
+   "failed": [
+    {
+     "base": "BTC",
+     "status": 500
+    },
+    {
+     "base": "ETH",
+     "status": 500
+    },
+    {
+     "base": "LTC",
+     "status": 500
+    },
+    {
+     "base": "ZEC",
+     "status": 500
+    }
+   ],
+   "failedCount": 4
   }
  },
- "calls": 787,
- "http": [],
- "ms": 135239
+ "calls": 675,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/LTC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  }
+ ],
+ "ms": 321595
 }
