@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T12:08:01.044Z",
- "run": "49792736985",
+ "at": "2026-12-16T12:37:59.992Z",
+ "run": "49798221983",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 161,
+   "ms": 175,
    "markets": 150,
    "crypto": 19,
    "pages": 1,
@@ -25,27 +25,27 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18808,
+   "ms": 19947,
    "bases": 15,
-   "bars": 2785
+   "bars": 2793
   },
   "binanceus": {
    "ok": true,
-   "ms": 81571,
+   "ms": 74381,
    "pairs": 262,
    "tracked": 252,
    "klineSymbols": 0,
    "depthRows": 252,
-   "tradesWritten": 469,
+   "tradesWritten": 618,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 255817,
+   "ms": 282362,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 9011,
+   "bars": 9931,
    "candles": 0,
    "failed": [
     {
@@ -53,14 +53,14 @@
      "status": 500
     },
     {
-     "base": "VTHO",
+     "base": "ETH",
      "status": 500
     }
    ],
    "failedCount": 2
   }
  },
- "calls": 668,
+ "calls": 695,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -70,10 +70,10 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/VTHO-USD/trades",
+   "path": "/products/ETH-USD/trades",
    "status": 500,
    "body": "{\"message\":\"Internal Server Error\"}"
   }
  ],
- "ms": 255864
+ "ms": 282396
 }
