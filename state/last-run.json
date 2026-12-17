@@ -1,6 +1,6 @@
 {
- "at": "2026-12-17T20:08:07.535Z",
- "run": "50146109857",
+ "at": "2026-12-17T20:38:16.468Z",
+ "run": "50152004052",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 312,
+   "ms": 233,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -25,45 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 18830,
+   "ms": 18879,
    "bases": 15,
-   "bars": 2800
-  },
-  "coinbase": {
-   "ok": true,
-   "ms": 63286,
-   "bases": 136,
-   "historyBases": 63,
-   "historyBehind": 0,
-   "bars": 12082,
-   "candles": 0,
-   "failed": [
-    {
-     "base": "GIGA",
-     "status": 500
-    }
-   ],
-   "failedCount": 1
+   "bars": 2828
   },
   "binanceus": {
    "ok": true,
-   "ms": 71395,
+   "ms": 57877,
    "pairs": 263,
    "tracked": 253,
    "klineSymbols": 0,
    "depthRows": 253,
-   "tradesWritten": 396,
+   "tradesWritten": 494,
    "symbolsBehind": 0
+  },
+  "coinbase": {
+   "ok": true,
+   "ms": 70300,
+   "bases": 136,
+   "historyBases": 63,
+   "historyBehind": 0,
+   "bars": 13203,
+   "candles": 0,
+   "failed": [],
+   "failedCount": 0
   }
  },
- "calls": 707,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/GIGA-USD/trades",
-   "status": 500,
-   "body": "{\"message\":\"Internal Server Error\"}"
-  }
- ],
- "ms": 71398
+ "calls": 716,
+ "http": [],
+ "ms": 70345
 }
