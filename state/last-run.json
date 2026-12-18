@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18T15:38:02.853Z",
- "run": "50328482945",
+ "at": "2026-12-18T16:08:21.477Z",
+ "run": "50334187945",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 181,
+   "ms": 408,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -25,40 +25,33 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 24308,
+   "ms": 25482,
    "bases": 15,
-   "bars": 3676
+   "bars": 3766
   },
   "coinbase": {
    "ok": true,
-   "ms": 29512,
+   "ms": 38560,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 15220,
+   "bars": 14831,
    "candles": 0,
    "failed": [],
    "failedCount": 0
   },
   "binanceus": {
    "ok": true,
-   "ms": 80823,
+   "ms": 57477,
    "pairs": 264,
    "tracked": 254,
    "klineSymbols": 0,
    "depthRows": 254,
-   "tradesWritten": 822,
+   "tradesWritten": 1180,
    "symbolsBehind": 0
   }
  },
- "calls": 747,
- "http": [
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/TURBO-USD/trades",
-   "status": 429,
-   "body": "{\"message\":\"Public rate limit exceeded\"}"
-  }
- ],
- "ms": 80825
+ "calls": 748,
+ "http": [],
+ "ms": 57479
 }
