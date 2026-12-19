@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19T07:08:24.297Z",
- "run": "50457983485",
+ "at": "2026-12-19T07:38:07.912Z",
+ "run": "50460718633",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 226,
+   "ms": 323,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -25,45 +25,65 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 17759,
+   "ms": 17767,
    "bases": 15,
-   "bars": 1987
+   "bars": 1960
   },
   "binanceus": {
    "ok": true,
-   "ms": 56032,
+   "ms": 59081,
    "pairs": 257,
    "tracked": 247,
    "klineSymbols": 0,
    "depthRows": 247,
-   "tradesWritten": 348,
+   "tradesWritten": 694,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 227833,
+   "ms": 245138,
    "bases": 134,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 7233,
+   "bars": 5148,
    "candles": 0,
    "failed": [
     {
+     "base": "BTC",
+     "status": 500
+    },
+    {
      "base": "ETH",
+     "status": 500
+    },
+    {
+     "base": "SOL",
      "status": 500
     }
    ],
-   "failedCount": 1
+   "failedCount": 3
   }
  },
- "calls": 678,
+ "calls": 677,
  "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/BTC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/ETH-USD/trades",
    "status": 500,
    "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SOL-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
   }
  ],
- "ms": 227879
+ "ms": 245243
 }
