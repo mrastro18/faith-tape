@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19T01:38:06.802Z",
- "run": "50426377782",
+ "at": "2026-12-19T02:08:03.719Z",
+ "run": "50429548823",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 93,
+   "ms": 299,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -25,27 +25,27 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 26713,
+   "ms": 23242,
    "bases": 15,
-   "bars": 2998
+   "bars": 3002
   },
   "binanceus": {
    "ok": true,
-   "ms": 67745,
+   "ms": 71688,
    "pairs": 257,
    "tracked": 247,
    "klineSymbols": 0,
    "depthRows": 247,
-   "tradesWritten": 1741,
+   "tradesWritten": 1254,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 390297,
+   "ms": 411228,
    "bases": 134,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 11307,
+   "bars": 9994,
    "candles": 0,
    "failed": [
     {
@@ -53,40 +53,26 @@
      "status": 500
     },
     {
-     "base": "DOGE",
-     "status": 500
-    },
-    {
      "base": "ETH",
-     "status": 500
-    },
-    {
-     "base": "LTC",
-     "status": 500
-    },
-    {
-     "base": "ME",
      "status": 500
     },
     {
      "base": "SOL",
      "status": 500
+    },
+    {
+     "base": "ZEC",
+     "status": 500
     }
    ],
-   "failedCount": 6
+   "failedCount": 4
   }
  },
- "calls": 691,
+ "calls": 693,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/BTC-USD/trades",
-   "status": 500,
-   "body": "{\"message\":\"Internal Server Error\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/DOGE-USD/trades",
    "status": 500,
    "body": "{\"message\":\"Internal Server Error\"}"
   },
@@ -98,22 +84,16 @@
   },
   {
    "host": "api.exchange.coinbase.com",
-   "path": "/products/LTC-USD/trades",
-   "status": 500,
-   "body": "{\"message\":\"Internal Server Error\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
-   "path": "/products/ME-USD/trades",
-   "status": 500,
-   "body": "{\"message\":\"Internal Server Error\"}"
-  },
-  {
-   "host": "api.exchange.coinbase.com",
    "path": "/products/SOL-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
    "status": 500,
    "body": "{\"message\":\"Internal Server Error\"}"
   }
  ],
- "ms": 390344
+ "ms": 411260
 }
