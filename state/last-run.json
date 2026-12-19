@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19T16:38:07.100Z",
- "run": "50512055564",
+ "at": "2026-12-19T17:08:07.480Z",
+ "run": "50515145085",
  "tasks": {
   "daily": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "kalshi": {
    "ok": true,
-   "ms": 333,
+   "ms": 208,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -23,15 +23,9 @@
    },
    "funding": "skipped"
   },
-  "kraken": {
-   "ok": true,
-   "ms": 17783,
-   "bases": 15,
-   "bars": 2590
-  },
   "coinbase": {
    "ok": true,
-   "ms": 19246,
+   "ms": 17408,
    "bases": 134,
    "historyBases": 63,
    "historyBehind": 0,
@@ -41,29 +35,85 @@
     {
      "base": "BTC",
      "status": 503
+    },
+    {
+     "base": "DOGE",
+     "status": 503
+    },
+    {
+     "base": "ETH",
+     "status": 503
+    },
+    {
+     "base": "NEAR",
+     "status": 503
+    },
+    {
+     "base": "SOL",
+     "status": 503
+    },
+    {
+     "base": "ZEC",
+     "status": 503
     }
    ],
-   "failedCount": 1
+   "failedCount": 6
+  },
+  "kraken": {
+   "ok": true,
+   "ms": 19913,
+   "bases": 15,
+   "bars": 2552
   },
   "binanceus": {
    "ok": true,
-   "ms": 60875,
+   "ms": 79975,
    "pairs": 257,
    "tracked": 247,
    "klineSymbols": 0,
    "depthRows": 247,
-   "tradesWritten": 623,
+   "tradesWritten": 460,
    "symbolsBehind": 0
   }
  },
- "calls": 647,
+ "calls": 649,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
    "path": "/products/BTC-USD/trades",
    "status": 503,
    "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/DOGE-USD/trades",
+   "status": 503,
+   "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 503,
+   "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/NEAR-USD/trades",
+   "status": 503,
+   "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/SOL-USD/trades",
+   "status": 503,
+   "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ZEC-USD/trades",
+   "status": 503,
+   "body": "{\"message\":\"Coinbase Exchange is currently under maintenance. For updates please see https://status.exchange.coinbase.com/.\"}"
   }
  ],
- "ms": 60879
+ "ms": 79978
 }
