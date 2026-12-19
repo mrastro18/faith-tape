@@ -1,15 +1,10 @@
 {
- "at": "2026-12-18T23:38:06.019Z",
- "run": "50411669353",
+ "at": "2026-12-19T00:08:05.087Z",
+ "run": "50415568895",
  "tasks": {
-  "daily": {
-   "ok": true,
-   "ms": 0,
-   "skipped": true
-  },
   "kalshi": {
    "ok": true,
-   "ms": 232,
+   "ms": 686,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -21,37 +16,74 @@
     "Energy": 6,
     "Indices": 5
    },
-   "funding": "skipped"
+   "funding": 1616257
+  },
+  "daily": {
+   "ok": true,
+   "ms": 3909,
+   "items": 14
   },
   "kraken": {
    "ok": true,
-   "ms": 17742,
+   "ms": 19921,
    "bases": 15,
-   "bars": 2286
+   "bars": 2399
   },
   "binanceus": {
    "ok": true,
-   "ms": 75926,
-   "pairs": 264,
-   "tracked": 254,
-   "klineSymbols": 0,
-   "depthRows": 254,
-   "tradesWritten": 366,
+   "ms": 112203,
+   "pairs": 257,
+   "tracked": 247,
+   "klineSymbols": 257,
+   "depthRows": 247,
+   "tradesWritten": 490,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 188860,
+   "ms": 174615,
    "bases": 136,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 12098,
+   "bars": 7707,
    "candles": 0,
-   "failed": [],
-   "failedCount": 0
+   "failed": [
+    {
+     "base": "ETH",
+     "status": 500
+    },
+    {
+     "base": "LTC",
+     "status": 500
+    },
+    {
+     "base": "PNUT",
+     "status": 500
+    }
+   ],
+   "failedCount": 3
   }
  },
- "calls": 728,
- "http": [],
- "ms": 188897
+ "calls": 957,
+ "http": [
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/ETH-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/LTC-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  },
+  {
+   "host": "api.exchange.coinbase.com",
+   "path": "/products/PNUT-USD/trades",
+   "status": 500,
+   "body": "{\"message\":\"Internal Server Error\"}"
+  }
+ ],
+ "ms": 174647
 }
