@@ -1,15 +1,15 @@
 {
- "at": "2026-12-19T03:08:09.138Z",
- "run": "50435637397",
+ "at": "2026-12-19T03:38:02.785Z",
+ "run": "50438618123",
  "tasks": {
   "daily": {
    "ok": true,
-   "ms": 0,
+   "ms": 1,
    "skipped": true
   },
   "kalshi": {
    "ok": true,
-   "ms": 215,
+   "ms": 227,
    "markets": 153,
    "crypto": 19,
    "pages": 1,
@@ -25,27 +25,27 @@
   },
   "kraken": {
    "ok": true,
-   "ms": 19950,
+   "ms": 17742,
    "bases": 15,
-   "bars": 2178
+   "bars": 1963
   },
   "binanceus": {
    "ok": true,
-   "ms": 80122,
+   "ms": 72968,
    "pairs": 257,
    "tracked": 247,
    "klineSymbols": 0,
    "depthRows": 247,
-   "tradesWritten": 801,
+   "tradesWritten": 631,
    "symbolsBehind": 0
   },
   "coinbase": {
    "ok": true,
-   "ms": 328423,
+   "ms": 368705,
    "bases": 134,
    "historyBases": 63,
    "historyBehind": 0,
-   "bars": 7491,
+   "bars": 6750,
    "candles": 0,
    "failed": [
     {
@@ -60,7 +60,7 @@
    "failedCount": 2
   }
  },
- "calls": 660,
+ "calls": 677,
  "http": [
   {
    "host": "api.exchange.coinbase.com",
@@ -75,5 +75,5 @@
    "body": "{\"message\":\"Internal Server Error\"}"
   }
  ],
- "ms": 328464
+ "ms": 368735
 }
